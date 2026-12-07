@@ -3,9 +3,6 @@ package com.rpgmetanoia.src.models.location.stabi;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.behavior.types.StabilityBehavior;
 import com.rpgmetanoia.src.common.models.submodels.location.Stability;
-import com.rpgmetanoia.src.common.models.*;
-import com.rpgmetanoia.src.blueprints.models.location.commonblueprint.*;
-import com.rpgmetanoia.src.blueprints.models.location.stability.*;
 
 public class Normal extends Stability {
 

@@ -3,9 +3,6 @@ package com.rpgmetanoia.src.models.location.envi;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.behavior.types.EnvironmentBehavior;
 import com.rpgmetanoia.src.common.models.submodels.location.Environment;
-import com.rpgmetanoia.src.common.models.*;
-import com.rpgmetanoia.src.blueprints.models.location.commonblueprint.*;
-import com.rpgmetanoia.src.blueprints.models.location.environment.*;
 
 public class Atmosphere extends Environment {
 

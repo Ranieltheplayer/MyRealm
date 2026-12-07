@@ -2,7 +2,6 @@ package com.rpgmetanoia.src.models.entity.npc.earth.newfor.danger;
 
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.entity.*;
-import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.behavior.types.EntityBehavior;
 
 public class BacteriumEsphillises extends Entity 
@@ -32,7 +31,7 @@ HasHealth
     public void pushSkill(Skill skill) { pushSkillSlot(skill); }
     public void pushBeh(EntityBehavior behavior) { pushBehavior(behavior); }
     public void pushFamBeh() { pushFamilialBehavior(); }
-
+ 
     public Skill returnSkill(int slot) { return returnSkillSlot(slot); }
     public EntityBehavior returnBeh(int slot) { return returnBehavior(slot); }
 

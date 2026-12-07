@@ -2,8 +2,6 @@ package com.rpgmetanoia.src.models.entity;
 
 import com.rpgmetanoia.src.behavior.types.EntityBehavior;
 import com.rpgmetanoia.src.common.models.submodels.Family;
-import com.rpgmetanoia.src.behavior.types.*;
-import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.entity.*;
 

@@ -2,7 +2,6 @@ package com.rpgmetanoia.src.models.entity.systementity.banks;
 
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.entity.*;
-import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.behavior.types.EntityBehavior;
 
 public class Rory extends Entity 
@@ -23,11 +22,6 @@ HasHealth
 
     @Override
     public int attack() { return super.getAttack(); }
-
-
-
-
-
 
     @Override
     public void getDamaged(int atkAmount) {

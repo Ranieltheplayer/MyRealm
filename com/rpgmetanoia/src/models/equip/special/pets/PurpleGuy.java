@@ -5,7 +5,6 @@ import com.rpgmetanoia.src.common.models.submodels.Enchantment;
 import com.rpgmetanoia.src.behavior.types.EquipmentBehavior;
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
 import com.rpgmetanoia.src.models.equip.special.SpecialEquipment;
-import com.rpgmetanoia.src.models.family.equipment.*;
 
 public class PurpleGuy extends SpecialEquipment 
 implements 

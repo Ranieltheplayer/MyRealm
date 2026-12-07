@@ -1,7 +1,6 @@
 package com.rpgmetanoia.src.models.equip.armor.upper.helmet;
 
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
-import com.rpgmetanoia.src.common.models.Equipment;
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
 import com.rpgmetanoia.src.behavior.types.EquipmentBehavior;
 import com.rpgmetanoia.src.models.Identity;

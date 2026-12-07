@@ -2,7 +2,6 @@ package com.rpgmetanoia.src.models.entity.systementity.shops;
 
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.entity.*;
-import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.behavior.types.EntityBehavior;
 
 public class UncomprehendableGuy extends Entity 
@@ -14,7 +13,7 @@ HasHealth
     public UncomprehendableGuy(int SkillSlot, int behaviorSlots) {
         super(0, 0, 0, SkillSlot, behaviorSlots);
     }
-
+  
     public UncomprehendableGuy(int hp, int defense, int attack, int attackSpeed, int speed,
                      int iq, int eq, int flexibility, int agility, int coordination) {
         super(hp, defense, attack, attackSpeed, speed,

@@ -2,7 +2,6 @@ package com.rpgmetanoia.src.models.entity.systementity.shops;
 
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.entity.*;
-import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.behavior.types.EntityBehavior;
 
 public class MysteriousGuy extends Entity 

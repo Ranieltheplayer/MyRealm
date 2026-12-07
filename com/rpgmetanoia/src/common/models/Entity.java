@@ -7,7 +7,7 @@ import com.rpgmetanoia.src.common.models.submodels.Family;
 
 public class Entity {
     private final Identity identity = new Identity();
-    private final Level level = new Level();
+    private final Level levels = new Level();
     private Family entityFamily = new Family();
     
     private int hp;

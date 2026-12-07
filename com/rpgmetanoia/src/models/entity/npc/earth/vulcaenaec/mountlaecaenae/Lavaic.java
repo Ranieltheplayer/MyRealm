@@ -2,7 +2,6 @@ package com.rpgmetanoia.src.models.entity.npc.earth.vulcaenaec.mountlaecaenae;
 
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.entity.*;
-import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.behavior.types.EntityBehavior;
 
 public class Lavaic extends Entity 
@@ -20,7 +19,7 @@ HasHealth
         super(hp, defense, attack, attackSpeed, speed,
               iq, eq, flexibility, agility, coordination);
     }
-
+  
     @Override
     public int attack() { return super.getAttack(); }
 

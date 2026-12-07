@@ -3,9 +3,6 @@ package com.rpgmetanoia.src.models.location.weath;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.behavior.types.WeatherBehavior;
 import com.rpgmetanoia.src.common.models.submodels.location.Weather;
-import com.rpgmetanoia.src.common.models.*;
-import com.rpgmetanoia.src.blueprints.models.location.commonblueprint.*;
-import com.rpgmetanoia.src.blueprints.models.location.weather.*;
 
 public class Thunderous extends Weather {
 
