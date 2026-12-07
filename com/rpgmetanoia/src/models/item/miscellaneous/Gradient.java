@@ -1,0 +1,22 @@
+package com.rpgmetanoia.src.models.item.miscellaneous;
+
+import com.rpgmetanoia.src.models.family.rarity.Omnipotence;
+import com.rpgmetanoia.src.common.models.*;
+import com.rpgmetanoia.src.blueprints.models.itemandmaterial.*;
+
+public class Gradient extends Item 
+implements 
+Omnipotence,
+Consumable,
+Craftable,
+Discardable,
+Insertable,
+Obtainable
+{
+    public Gradient() {
+        super(0);
+    }
+
+    public void genID(int id, int name) { generateID(id, name); }
+    public Identity getID() { return getIdentity(); }
+}

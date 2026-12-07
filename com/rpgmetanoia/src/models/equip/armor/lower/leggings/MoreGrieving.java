@@ -1,0 +1,40 @@
+package com.rpgmetanoia.src.models.equip.armor.upper.leggings;
+
+import com.rpgmetanoia.src.blueprints.models.equipment.*;
+import com.rpgmetanoia.src.models.equip.armor.ArmorEquipment;
+import com.rpgmetanoia.src.models.family.equipment.*;
+
+public class MoreGrieving extends ArmorEquipment 
+implements 
+Wood,
+LowerArmor
+{
+
+    public MoreGrieving(int enchantmentCapacity, int behaviorCapacity) {
+        super(enchantmentCapacity, behaviorCapacity);
+        setDurability(20);
+    }
+
+    @Override
+    public int getArmorValue { return 15 + getEnhanceAmount(); }
+
+    public void pushEnc(Enchantment enchant) { pushEnchant(enchant); }
+    public void pushBeh(EquipmentBehavior behavior) { pushBehavior(behavior); }
+    public int getEnchantCount() { return getEnchantmentCount(); }
+    public int getBehCount() { return getBehaviorCount(); }
+    public void genID(int id, String name) { generateID(id, name); }
+    public Identity getID() { return getIdentity(); }
+         public int getDura() { return getDurability(); }
+     public int getEnhAmount() { return getEnhanceAmount(); }
+    public void setEnhAmount(int newAmount) { setEnhanceAmount(newAmount); }
+    public void addEnhAmount(int adder) { addEnhanceAmount(adder); }
+
+    public Enchantment returnEnc(int slot) { return returnEnchantt(slot); }
+    public EquipmentBehavior returnBeh(int slot) { return returnBehavior(slot); }
+
+    public Enchantment popAndReturnEnc() { return popAndReturnEnchant(); }
+    public EquipmentBehavior popAndReturnBeh() { return popAndReturnBehavior(); }
+
+    public void popEnc() { popEnchant(); }
+    public void popBeh() { popEquipBeh(); }
+}

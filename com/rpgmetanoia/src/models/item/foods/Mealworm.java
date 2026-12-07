@@ -1,0 +1,37 @@
+package com.rpgmetanoia.src.models.item.food;
+
+import com.rpgmetanoia.src.models.family.rarity.Common;
+import com.rpgmetanoia.src.common.models.*;
+import com.rpgmetanoia.src.blueprints.models.itemandmaterial.*;
+
+public class Mealworm extends Item 
+implements 
+Common,
+Consumable,
+Craftable,
+Discardable,
+Insertable,
+Obtainable
+{
+    public Mealworm(int behaviorNum) {
+        super(behaviorNum);
+    }
+
+    public void genID(int id, int name) { generateID(id, name); }
+    public Identity getID() { return getIdentity(); }
+
+    public int getBehCount() { return getBehaviorCount(); }
+
+    public void pushBeh(ItemBehavior itemBehavior) {
+        pushBehavior(itemBehavior);
+    }
+    public ItemBehavior returnBeh(int slot) {
+        returnBehavior(slot);
+    }
+    public ItemBehavior popAndReturnBeh() {
+        popAndReturnBehavior()
+    }
+    public void popBeh() {
+        popBehavior();
+    }
+}

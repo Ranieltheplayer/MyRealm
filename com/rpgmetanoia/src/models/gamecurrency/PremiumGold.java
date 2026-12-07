@@ -1,0 +1,53 @@
+package com.rpgmetanoia.src.models.gamecurrency;
+
+import com.rpgmetanoia.src.common.models.GameCurrency;
+import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.blueprints.models.gamecurrency.*;
+
+public class PremiumGold extends GameCurrency 
+implements 
+Accessable,
+Bankable,
+Obtainable,
+Usable
+{
+
+    public PremiumGold() {}
+
+    public void genID(int id, String name) {
+        generateID(id, name);
+    }
+    public Identity getID() {
+        return getIdentity();
+    }
+
+    public int getEquivalence() { 
+        return getCurrencyEquivalence(); 
+    }
+    public double getRatioTo(GameCurrency currency) {
+        return getCurrencyRatioTo(currency);
+    }
+
+    public int getTotalMaxAmount() { return getTotalCurrencyMaxAmount(); }
+    public int getOccupiedAmount() { return getOccupiedCurrencyAmount(); }
+    public int getAvailableAmount() { return getAvailableCurrencyAmount(); }
+
+    public void setEquivalence(int newEquivalence) {
+        setCurrencyEquivalence(newEquivalence);
+    }
+    public void setTotalMaxAmount(int newAmount) {
+        setTotalCurrencyMaxAmount(newAmount);
+    }
+    public void modifyEquivalence(int modifier) {
+        modifyCurrencyEquivalence(modifier);
+    }
+    public void modifyTotalMaxAmount(int modifier) {
+        modifyTotalCurrencyMaxAmount(modifier);
+    }
+    public void occupyAmount(int amount) {
+        occupyCurrencyAmount(amount);
+    }
+    public void releaseAmount(int amount) {
+        releaseCurrencyAmount(amount);
+    }
+}
