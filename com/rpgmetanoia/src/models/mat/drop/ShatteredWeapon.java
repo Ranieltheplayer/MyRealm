@@ -1,11 +1,12 @@
-package com.rpgmetanoia.drc.models.mat.drop;
+package com.rpgmetanoia.src.models.mat.drop;
 
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Material;
 import com.rpgmetanoia.src.common.models.submodels.behavior.MaterialBehavior;
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.*;
+import com.rpgmetanoia.src.blueprints.models.itemandmaterial.Throwable;
 
-public class ShatteredWrapon extends Material
+public class ShatteredWeapon extends Material
 implements
 Consumable, 
 Ingredient,
@@ -17,7 +18,7 @@ Throwable
     super(behaviorCapacity);
   }
   
-  public void genID(int id, iString name) {
+  public void genID(int id, String name) {
     generateID(id, name);
   }
   public Identity getID() {

@@ -1,7 +1,10 @@
 package com.rpgmetanoia.src.models.equip.special.pets;
 
+import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.common.models.submodels.Enchantment;
+import com.rpgmetanoia.src.common.models.submodels.behavior.EquipmentBehavior;
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
-import com.rpgmetanoia.src.models.equip.armor.SpecialEquipment;
+import com.rpgmetanoia.src.models.equip.special.SpecialEquipment;
 import com.rpgmetanoia.src.models.family.equipment.*;
 
 public class Catty extends SpecialEquipment 
@@ -15,7 +18,7 @@ Special
     }
 
     @Override
-    public int[] getSpecialValue() {
+    public int[] getSpecialValues() {
         int[] value = new int[3];
 
         value[0] = 10 + getEnhanceAmount();
@@ -34,12 +37,12 @@ Special
     public void setEnhAmount(int newAmount) { setEnhanceAmount(newAmount); }
     public void addEnhAmount(int adder) { addEnhanceAmount(adder); }
 
-    public Enchantment returnEnc(int slot) { return returnEnchantt(slot); }
+    public Enchantment returnEnc(int slot) { return returnEnchant(slot); }
     public EquipmentBehavior returnBeh(int slot) { return returnBehavior(slot); }
 
     public Enchantment popAndReturnEnc() { return popAndReturnEnchant(); }
     public EquipmentBehavior popAndReturnBeh() { return popAndReturnBehavior(); }
 
     public void popEnc() { popEnchant(); }
-    public void popBeh() { popEquipBeh(); }
+    public void popBeh() { popBehavior(); }
 }

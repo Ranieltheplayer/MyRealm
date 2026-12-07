@@ -1,16 +1,19 @@
 package com.rpgmetanoia.src.models.equip.weapon.swords;
 
+import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.common.models.submodels.Enchantment;
+import com.rpgmetanoia.src.common.models.submodels.behavior.EquipmentBehavior;
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
 import com.rpgmetanoia.src.models.equip.weapon.WeaponEquipment;
 import com.rpgmetanoia.src.models.family.equipment.*;
 
-public class StonyWord.java extends WeaponEquipment 
+public class StonyWord extends WeaponEquipment
 implements 
 Stone,
 Offense
 {
 
-    public StonyWord.java(int enchantmentCapacity, int behaviorCapacity) {
+    public StonyWord(int enchantmentCapacity, int behaviorCapacity) {
         super(enchantmentCapacity, behaviorCapacity);
         setDurability(20);
     }

@@ -1,5 +1,7 @@
 package com.rpgmetanoia.src.models.entity;
 
+import com.rpgmetanoia.src.common.models.submodels.behavior.EntityBehavior;
+import com.rpgmetanoia.src.common.models.submodels.Family;
 import com.rpgmetanoia.src.common.models.submodels.behavior.*;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.*;
@@ -21,14 +23,16 @@ CanEquip
 
     public Player(int equipmentSlots, int inventorySlots, int itemSlots, int SkillSlot, int behaviorSlots) {
         super(equipmentSlots, inventorySlots, itemSlots, SkillSlot, behaviorSlots);
-        this.playerFamily = family;
+        this.playerFamily = new Family();
+        setFamily(playerFamily);
     }
 
     public Player(int hp, int defense, int attack, int attackSpeed, int speed,
                      int iq, int eq, int flexibility, int agility, int coordination, Family family) {
         super(hp, defense, attack, attackSpeed, speed,
               iq, eq, flexibility, agility, coordination);
-        this.playerFamily = family;
+        this.playerFamily = family == null ? new Family() : family;
+        setFamily(playerFamily);
     }
 
     @Override
@@ -42,7 +46,7 @@ CanEquip
     public void pushEq(Equipment equip) { pushEquip(equip); }
     public void pushItem(Item object) { pushObj(object); }
     public void pushMat(Material item) { pushIt(item); }
-    public void pushS(Skill skill) { pushSkill(skill); }
+    public void pushS(Skill skill) { pushSkillSlot(skill); }
     public void pushBeh(EntityBehavior behavior) { pushBehavior(behavior); }
     public void pushFamBeh() { pushFamilialBehavior(); }
 

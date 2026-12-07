@@ -1,5 +1,6 @@
 package com.rpgmetanoia.src.models.skill.destruction;
 
+import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Skill;
 import com.rpgmetanoia.src.common.models.submodels.behavior.SkillBehavior;
 

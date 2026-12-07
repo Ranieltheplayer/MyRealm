@@ -1,22 +1,30 @@
-package com.rpgmetanoia.src.models.equip.weapon.staffs;
+package com.rpgmetanoia.src.models.equip.special.pets;
 
+import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.common.models.submodels.Enchantment;
+import com.rpgmetanoia.src.common.models.submodels.behavior.EquipmentBehavior;
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
-import com.rpgmetanoia.src.models.equip.weapon.WeaponEquipment;
+import com.rpgmetanoia.src.models.equip.special.SpecialEquipment;
 import com.rpgmetanoia.src.models.family.equipment.*;
 
-public class YouCantMessWithThisStaff extends WeaponEquipment 
+public class DevourerOFCuteness extends SpecialEquipment 
 implements 
-Leatherian,
-Offense
+Special
 {
 
-    public YouCantMessWithThisStaff(int enchantmentCapacity, int behaviorCapacity) {
+    public DevourerOFCuteness(int enchantmentCapacity, int behaviorCapacity) {
         super(enchantmentCapacity, behaviorCapacity);
-        setDurability(10);
+        setDurability(1);
     }
 
     @Override
-    public int getOffenseValue() { return 25 + getEnhanceAmount(); }
+    public int[] getSpecialValues() {
+        int[] value = new int[3];
+
+        value[0] = 50 + getEnhanceAmount();
+        value[1] = 20 + getEnhanceAmount();
+        value[2] = 10 + getEnhanceAmount();
+    }
 
     public void pushEnc(Enchantment enchant) { pushEnchant(enchant); }
     public void pushBeh(EquipmentBehavior behavior) { pushBehavior(behavior); }

@@ -19,6 +19,8 @@ public class World {
     public void generateID(int id, String name) {
         generateIdentity(id, name);
     }
+
+    public Identity getIdentity() { return identity; }
     
     private int getWorldContinentCount() {
       return continentCounter;

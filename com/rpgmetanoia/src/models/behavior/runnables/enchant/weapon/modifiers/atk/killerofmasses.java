@@ -2,7 +2,7 @@ package com.rpgmetanoia.src.models.behavior.runnables.enchant.weapon.modifiers.a
 
 import com.rpgmetanoia.src.common.models.submodels.behavior.EnchantmentBehavior;
 
-public class killerofmasses extends Enchantmentbehavior implements Runnable {
+public class killerofmasses extends EnchantmentBehavior implements Runnable {
     @Override
     public void run() {
         

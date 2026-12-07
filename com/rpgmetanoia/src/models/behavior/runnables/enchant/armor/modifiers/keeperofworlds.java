@@ -2,7 +2,7 @@ package com.rpgmetanoia.src.models.behavior.runnables.enchant.armor.modifiers;
 
 import com.rpgmetanoia.src.common.models.submodels.behavior.EnchantmentBehavior;
 
-public class keeperofworlds extends Enchantmentbehavior implements Runnable {
+public class keeperofworlds extends EnchantmentBehavior implements Runnable {
     @Override
     public void run() {
         

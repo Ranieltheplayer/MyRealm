@@ -1,5 +1,7 @@
 package com.rpgmetanoia.src.models.item.food;
 
+import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.common.models.submodels.behavior.ItemBehavior;
 import com.rpgmetanoia.src.models.family.rarity.Unique;
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.*;

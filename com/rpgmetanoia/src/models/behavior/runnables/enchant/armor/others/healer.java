@@ -2,7 +2,7 @@ package com.rpgmetanoia.src.models.behavior.runnables.enchant.armor.others;
 
 import com.rpgmetanoia.src.common.models.submodels.behavior.EnchantmentBehavior;
 
-public class healer extends Enchantmentbehavior implements Runnable {
+public class healer extends EnchantmentBehavior implements Runnable {
     @Override
     public void run() {
         

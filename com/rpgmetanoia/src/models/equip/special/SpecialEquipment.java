@@ -9,7 +9,7 @@ import com.rpgmetanoia.src.common.models.Equipment;
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
 
 public abstract class SpecialEquipment extends Equipment
-        implements CanBeEnhanced, Enchantable, Obtainable {
+        implements CanBeEnhanced, Enchantable, Breakable, Fixable, Obtainable {
 
     protected SpecialEquipment() {
         super();

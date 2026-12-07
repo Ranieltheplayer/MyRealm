@@ -2,7 +2,7 @@ package com.rpgmetanoia.src.models.behavior.runnables.enchant.weapon.modifiers.a
 
 import com.rpgmetanoia.src.common.models.submodels.behavior.EnchantmentBehavior;
 
-public class lightweight extends Enchantmentbehavior implements Runnable {
+public class lightweight extends EnchantmentBehavior implements Runnable {
     @Override
     public void run() {
         

@@ -1,11 +1,12 @@
 package com.rpgmetanoia.src.models.mat.special;
 
+import com.rpgmetanoia.src.blueprints.models.itemandmaterial.Throwable;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Material;
 import com.rpgmetanoia.src.common.models.submodels.behavior.MaterialBehavior;
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.*;
 
-public class SomethingThatIsNotHere extends Material
+public class SomethingThatIsNotYetHere extends Material
 implements
 Consumable, 
 Ingredient,
@@ -13,11 +14,11 @@ Obtainable,
 Discardable,
 Throwable
 {
-  public SomethingThatIsNotHere(int behaviorCapacity) {
+  public SomethingThatIsNotYetHere(int behaviorCapacity) {
     super(behaviorCapacity);
   }
   
-  public void genID(int id, iString name) {
+  public void genID(int id, String name) {
     generateID(id, name);
   }
   public Identity getID() {

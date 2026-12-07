@@ -2,7 +2,7 @@ package com.rpgmetanoia.src.models.behavior.runnables.enchant.armor.elementals;
 
 import com.rpgmetanoia.src.common.models.submodels.behavior.EnchantmentBehavior;
 
-public class firebane extends Enchantmentbehavior implements Runnable {
+public class firebane extends EnchantmentBehavior implements Runnable {
     @Override
     public void run() {
         

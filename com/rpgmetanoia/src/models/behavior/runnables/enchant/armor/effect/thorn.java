@@ -2,7 +2,7 @@ package com.rpgmetanoia.src.models.behavior.runnables.enchant.armor.effect;
 
 import com.rpgmetanoia.src.common.models.submodels.behavior.EnchantmentBehavior;
 
-public class thorn extends Enchantmentbehavior implements Runnable {
+public class thorn extends EnchantmentBehavior implements Runnable {
     @Override
     public void run() {
         

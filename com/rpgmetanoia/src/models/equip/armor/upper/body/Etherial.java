@@ -1,5 +1,8 @@
 package com.rpgmetanoia.src.models.equip.armor.upper.body;
 
+import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.common.models.submodels.Enchantment;
+import com.rpgmetanoia.src.common.models.submodels.behavior.EquipmentBehavior;
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
 import com.rpgmetanoia.src.models.equip.armor.ArmorEquipment;
 import com.rpgmetanoia.src.models.family.equipment.*;
@@ -16,7 +19,7 @@ UpperArmor
     }
 
     @Override
-    public int getArmorValue { return 20 + getEnhanceAmount(); }
+    public int getArmorValue() { return 20 + getEnhanceAmount(); }
 
     public void pushEnc(Enchantment enchant) { pushEnchant(enchant); }
     public void pushBeh(EquipmentBehavior behavior) { pushBehavior(behavior); }
@@ -29,12 +32,12 @@ UpperArmor
     public void setEnhAmount(int newAmount) { setEnhanceAmount(newAmount); }
     public void addEnhAmount(int adder) { addEnhanceAmount(adder); }
 
-    public Enchantment returnEnc(int slot) { return returnEnchantt(slot); }
+    public Enchantment returnEnc(int slot) { return returnEnchant(slot); }
     public EquipmentBehavior returnBeh(int slot) { return returnBehavior(slot); }
 
     public Enchantment popAndReturnEnc() { return popAndReturnEnchant(); }
     public EquipmentBehavior popAndReturnBeh() { return popAndReturnBehavior(); }
 
     public void popEnc() { popEnchant(); }
-    public void popBeh() { popEquipBeh(); }
+    public void popBeh() { popBehavior(); }
 }

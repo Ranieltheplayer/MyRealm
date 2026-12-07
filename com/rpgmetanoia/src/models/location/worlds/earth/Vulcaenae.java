@@ -1,15 +1,11 @@
 package com.rpgmetanoia.src.models.location.worlds.earth;
 
-import com.rpgmetanoia.src.model.Identity;
+import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Location;
 import com.rpgmetanoia.src.common.models.Continent;
 
-public class Vulcaenaec extends Continent {
-  public Vulcaenaec(int capacity) {
-    super(capacity);
-  }
-  
-  public Newfor(int capacity) {
+public class Vulcaenae extends Continent {
+  public Vulcaenae(int capacity) {
     super(capacity);
   }
   

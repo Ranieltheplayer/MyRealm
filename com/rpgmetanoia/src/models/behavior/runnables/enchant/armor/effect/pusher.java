@@ -2,7 +2,7 @@ package com.rpgmetanoia.src.models.behavior.runnables.enchant.armor.effect;
 
 import com.rpgmetanoia.src.common.models.submodels.behavior.EnchantmentBehavior;
 
-public class pusher extends Enchantmentbehavior implements Runnable {
+public class pusher extends EnchantmentBehavior implements Runnable {
     @Override
     public void run() {
         

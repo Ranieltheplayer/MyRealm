@@ -9,7 +9,7 @@ import com.rpgmetanoia.src.models.equip.armor.ArmorEquipment;
 import com.rpgmetanoia.src.models.family.equipment.*;
 
 public class UnbreakableOne extends ArmorEquipment
-        implements Diamond {
+        implements Diamond, UpperArmor {
 
     public UnbreakableOne(int enchantmentCapacity, int behaviorCapacity) {
         super(enchantmentCapacity, behaviorCapacity);

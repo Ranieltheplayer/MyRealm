@@ -2,7 +2,7 @@ package com.rpgmetanoia.src.models.behavior.runnables.enchant.armor.effect;
 
 import com.rpgmetanoia.src.common.models.submodels.behavior.EnchantmentBehavior;
 
-public class rage extends Enchantmentbehavior implements Runnable {
+public class rage extends EnchantmentBehavior implements Runnable {
     @Override
     public void run() {
         

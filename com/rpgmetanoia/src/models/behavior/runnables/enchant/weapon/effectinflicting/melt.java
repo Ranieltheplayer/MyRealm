@@ -2,7 +2,7 @@ package com.rpgmetanoia.src.models.behavior.runnables.enchant.weapon.effectinfli
 
 import com.rpgmetanoia.src.common.models.submodels.behavior.EnchantmentBehavior;
 
-public class melt extends Enchantmentbehavior implements Runnable {
+public class melt extends EnchantmentBehavior implements Runnable {
     @Override
     public void run() {
         

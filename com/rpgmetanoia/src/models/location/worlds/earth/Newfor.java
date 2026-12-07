@@ -1,6 +1,6 @@
 package com.rpgmetanoia.src.models.location.worlds.earth;
 
-import com.rpgmetanoia.src.model.Identity;
+import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Location;
 import com.rpgmetanoia.src.common.models.Continent;
 

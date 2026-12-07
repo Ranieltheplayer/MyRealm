@@ -2,8 +2,8 @@ package com.rpgmetanoia.src.models.entity.npc.earth.newfor.beligium;
 
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.entity.*;
-import Identity;
-import EntityBehavior;
+import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.common.models.submodels.behavior.EntityBehavior;
 
 public class Hunter extends Entity 
 implements 
@@ -23,17 +23,11 @@ HasHealth
 
     @Override
     public int attack() { return super.getAttack(); }
-    @Override
     public int attackWith(int slotNum) { return attack(); }
-    @Override
     public int attackWith(Identity anyID) { return attack(); }
-    @Override
     public int attackBy(int slotNum) { return attack(); }
-    @Override
     public int attackBy(Identity anyID) { return attack(); }
-    @Override
     public int attackThroughRequired(int slotNum) { return attack(); }
-    @Override
     public int attackThroughRequired(Identity anyID) { return attack(); }
 
     @Override

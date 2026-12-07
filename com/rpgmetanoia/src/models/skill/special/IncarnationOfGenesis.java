@@ -1,5 +1,6 @@
 package com.rpgmetanoia.src.models.skill.special;
 
+import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Skill;
 import com.rpgmetanoia.src.common.models.submodels.behavior.SkillBehavior;
 
@@ -10,7 +11,7 @@ import com.rpgmetanoia.src.blueprints.models.skill.type.*;
 public class IncarnationOfGenesis extends Skill
 implements
 Special,
-Derivatiion,
+Derivative,
 Ultimate,
 Custom {
 

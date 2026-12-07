@@ -1,5 +1,6 @@
 package com.rpgmetanoia.src.models.equip.armor.upper.body;
 
+import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
 import com.rpgmetanoia.src.models.equip.armor.ArmorEquipment;
 import com.rpgmetanoia.src.models.family.equipment.*;
@@ -16,7 +17,7 @@ UpperArmor
     }
 
     @Override
-    public int getArmorValue { return 1 + getEnhanceAmount(); }
+    public int getArmorValue() { return 1 + getEnhanceAmount(); }
 
     public void genID(int id, String name) { generateID(id, name); }
     public Identity getID() { return getIdentity(); }

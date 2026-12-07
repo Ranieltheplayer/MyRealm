@@ -1,5 +1,6 @@
 package com.rpgmetanoia.drc.models.mat.miner;
 
+import com.rpgmetanoia.src.blueprints.models.itemandmaterial.Throwable;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Material;
 import com.rpgmetanoia.src.common.models.submodels.behavior.MaterialBehavior;
@@ -17,7 +18,7 @@ Throwable
     super(behaviorCapacity);
   }
   
-  public void genID(int id, iString name) {
+  public void genID(int id, String name) {
     generateID(id, name);
   }
   public Identity getID() {

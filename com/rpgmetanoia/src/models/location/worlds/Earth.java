@@ -12,7 +12,7 @@ public class Earth extends World {
       generateID(id, name);
     }
     public Identity getID() {
-      getIdentity();
+      return getIdentity();
     }
     
     public int getConCount() {
@@ -23,7 +23,7 @@ public class Earth extends World {
       pushContinent(continent);
     }
     public Continent returnCon() {
-      return returnContinent();
+      return returnContinent(0);
     }
     public Continent popAndReturnCon() {
       return popAndReturnContinent();

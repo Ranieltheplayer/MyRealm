@@ -1,5 +1,6 @@
 package com.rpgmetanoia.src.models.equip.armor.upper.helmet;
 
+import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
 import com.rpgmetanoia.src.models.equip.armor.ArmorEquipment;
 import com.rpgmetanoia.src.models.family.equipment.*;

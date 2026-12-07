@@ -1,5 +1,9 @@
 package com.rpgmetanoia.src.models.location.worlds.earth.vulcaenaec;
 
+import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.common.models.submodels.location.Weather;
+import com.rpgmetanoia.src.common.models.submodels.location.Environment;
+import com.rpgmetanoia.src.common.models.submodels.location.Stability;
 import com.rpgmetanoia.src.common.models.*;
 
 public class Mons extends Location {
@@ -8,11 +12,11 @@ public class Mons extends Location {
         super(environmentCapacity, stabilityCapacity, weatherCapacity);
     }
 
-    public void genID(int id, String name) { generateID(); }
+    public void genID(int id, String name) { generateID(id, name); }
     public Identity getID() { return getIdentity(); }
 
     public int getEnviCount() { return getEnvironmentCount(); }
-    public int getStabiCount() { return getStabilityCount();; }
+    public int getStabiCount() { return getStabilityCount(); }
     public int getWeathCount() { return getWeatherCount(); }
 
     public void pushEnvi(Environment environment) { pushEnv(environment); }

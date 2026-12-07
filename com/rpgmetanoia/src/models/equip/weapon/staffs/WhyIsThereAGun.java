@@ -1,5 +1,8 @@
 package com.rpgmetanoia.src.models.equip.weapon.staffs;
 
+import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.common.models.submodels.Enchantment;
+import com.rpgmetanoia.src.common.models.submodels.behavior.EquipmentBehavior;
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
 import com.rpgmetanoia.src.models.equip.weapon.WeaponEquipment;
 import com.rpgmetanoia.src.models.family.equipment.*;

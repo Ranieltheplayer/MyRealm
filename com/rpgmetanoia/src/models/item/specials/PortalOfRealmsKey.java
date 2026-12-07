@@ -1,5 +1,7 @@
 package com.rpgmetanoia.src.models.item.specials;
 
+import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.common.models.submodels.behavior.ItemBehavior;
 import com.rpgmetanoia.src.models.family.rarity.Omnipotence;
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.*;
@@ -17,7 +19,7 @@ Obtainable
         super(behaviorNum);
     }
 
-    public void genID(int id, int name) { generateID(id, name); }
+    public void genID(int id, String name) { generateID(id, name); }
     public Identity getID() { return getIdentity(); }
 
     public int getBehCount() { return getBehaviorCount(); }
@@ -26,10 +28,10 @@ Obtainable
         pushBehavior(itemBehavior);
     }
     public ItemBehavior returnBeh(int slot) {
-        returnBehavior(slot);
+        return returnBehavior(slot);
     }
     public ItemBehavior popAndReturnBeh() {
-        popAndReturnBehavior()
+        return popAndReturnBehavior();
     }
     public void popBeh() {
         popBehavior();

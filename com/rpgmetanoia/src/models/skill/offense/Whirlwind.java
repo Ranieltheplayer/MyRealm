@@ -1,5 +1,6 @@
 package com.rpgmetanoia.src.models.skill.offense;
 
+import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Skill;
 import com.rpgmetanoia.src.common.models.submodels.behavior.SkillBehavior;
 
@@ -7,14 +8,14 @@ import com.rpgmetanoia.src.blueprints.models.skill.coverage.*;
 import com.rpgmetanoia.src.blueprints.models.skill.hierarchy.*;
 import com.rpgmetanoia.src.blueprints.models.skill.type.*;
 
-public class WhirlWind extends Skill
+public class Whirlwind extends Skill
 implements
 Offensive,
 Derivative,
 Rare,
 Ranged {
 
-  public WhirlWind(int behaviorCapacity) {
+  public Whirlwind(int behaviorCapacity) {
     super(behaviorCapacity);
   }
 

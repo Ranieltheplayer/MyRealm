@@ -1,26 +1,29 @@
-package com.rpgmetanoia.src.models.equip.special.pets;
+package com.rpgmetanoia.src.models.equip.special.special;
 
+import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.common.models.submodels.Enchantment;
+import com.rpgmetanoia.src.common.models.submodels.behavior.EquipmentBehavior;
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
-import com.rpgmetanoia.src.models.equip.armor.SpecialEquipment;
+import com.rpgmetanoia.src.models.equip.special.SpecialEquipment;
 import com.rpgmetanoia.src.models.family.equipment.*;
 
-public class DevourerOFCuteness extends SpecialEquipment 
+public class OrbOfJacob extends SpecialEquipment 
 implements 
 Special
 {
 
-    public DevourerOFCuteness(int enchantmentCapacity, int behaviorCapacity) {
+    public OrbOfJacob(int enchantmentCapacity, int behaviorCapacity) {
         super(enchantmentCapacity, behaviorCapacity);
         setDurability(1);
     }
 
     @Override
-    public int[] getSpecialValue() {
+    public int[] getSpecialValues() {
         int[] value = new int[3];
 
         value[0] = 50 + getEnhanceAmount();
-        value[1] = 20 + getEnhanceAmount();
-        value[2] = 10 + getEnhanceAmount();
+        value[1] = 200 + getEnhanceAmount();
+        value[2] = 50 + getEnhanceAmount();
     }
 
     public void pushEnc(Enchantment enchant) { pushEnchant(enchant); }
@@ -34,12 +37,12 @@ Special
     public void setEnhAmount(int newAmount) { setEnhanceAmount(newAmount); }
     public void addEnhAmount(int adder) { addEnhanceAmount(adder); }
 
-    public Enchantment returnEnc(int slot) { return returnEnchantt(slot); }
+    public Enchantment returnEnc(int slot) { return returnEnchant(slot); }
     public EquipmentBehavior returnBeh(int slot) { return returnBehavior(slot); }
 
     public Enchantment popAndReturnEnc() { return popAndReturnEnchant(); }
     public EquipmentBehavior popAndReturnBeh() { return popAndReturnBehavior(); }
 
     public void popEnc() { popEnchant(); }
-    public void popBeh() { popEquipBeh(); }
+    public void popBeh() { popBehavior(); }
 }
