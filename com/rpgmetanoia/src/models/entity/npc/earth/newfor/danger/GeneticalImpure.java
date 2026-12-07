@@ -23,12 +23,6 @@ HasHealth
 
     @Override
     public int attack() { return super.getAttack(); }
-    public int attackWith(int slotNum) { return attack(); }
-    public int attackWith(com.rpgmetanoia.src.models.Identity anyID) { return attack(); }
-    public int attackBy(int slotNum) { return attack(); }
-    public int attackBy(com.rpgmetanoia.src.models.Identity anyID) { return attack(); }
-    public int attackThroughRequired(int slotNum) { return attack(); }
-    public int attackThroughRequired(com.rpgmetanoia.src.models.Identity anyID) { return attack(); }
 
     @Override
     public void getDamaged(int atkAmount) {

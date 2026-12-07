@@ -1,3 +1,3 @@
-package com.rpgmetanoia.src.models.family.entity.time;
+package com.rpgmetanoia.src.models.family.entity.hierarchy;
 
 public interface General {}

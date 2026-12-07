@@ -24,6 +24,7 @@ Special
         value[0] = 500 + getEnhanceAmount();
         value[1] = 500 + getEnhanceAmount();
         value[2] = 1000 + getEnhanceAmount();
+        return value;
     }
 
     public void pushEnc(Enchantment enchant) { pushEnchant(enchant); }

@@ -1,4 +1,4 @@
-package com.rpgmetanoia.src.models.mat.ore;
+package com.rpgmetanoia.src.models.mat.ores;
 
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.Throwable;
 import com.rpgmetanoia.src.models.Identity;

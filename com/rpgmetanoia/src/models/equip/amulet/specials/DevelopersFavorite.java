@@ -28,6 +28,7 @@ Special
         values[0] = 5000;
         values[1] = 1000;
         values[2] = 1000;
+        return values;
     }
 
     public void pushEnc(Enchantment enchant) { pushEnchant(enchant); }

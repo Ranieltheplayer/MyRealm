@@ -16,7 +16,7 @@ public class Montefort extends Location {
     public Identity getID() { return getIdentity(); }
 
     public int getEnviCount() { return getEnvironmentCount(); }
-    public int getStabiCount() { return getStabilityCount();; }
+    public int getStabiCount() { return getStabilityCount(); }
     public int getWeathCount() { return getWeatherCount(); }
 
     public void pushEnvi(Environment environment) { pushEnv(environment); }

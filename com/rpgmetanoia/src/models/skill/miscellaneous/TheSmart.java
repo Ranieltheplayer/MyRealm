@@ -11,7 +11,7 @@ import com.rpgmetanoia.src.blueprints.models.skill.type.*;
 public class TheSmart extends Skill
 implements
 Miscellaneous,
-Derivative,
+Derivation,
 Unique,
 Custom {
 
@@ -41,5 +41,16 @@ Custom {
   }
   public void popBeh() {
     popBehavior();
+  }
+
+  @Override
+  public void execute() {
+    throw new UnsupportedOperationException("Skill action has not been implemented");
+  }
+
+  @Override
+  public Identity referToOrigin() {
+    // TODO Auto-generated method stub
+    throw new UnsupportedOperationException("Unimplemented method 'referToOrigin'");
   }
 }

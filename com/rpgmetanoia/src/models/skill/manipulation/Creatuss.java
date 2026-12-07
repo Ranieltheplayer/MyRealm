@@ -1,6 +1,7 @@
 package com.rpgmetanoia.src.models.skill.manipulation;
 
 import com.rpgmetanoia.src.models.Identity;
+import com.rpgmetanoia.src.common.models.Item;
 import com.rpgmetanoia.src.common.models.Skill;
 import com.rpgmetanoia.src.common.models.submodels.behavior.SkillBehavior;
 
@@ -41,5 +42,25 @@ Area {
   }
   public void popBeh() {
     popBehavior();
+  }
+
+  @Override
+  public Skill createDerivation() {
+    throw new UnsupportedOperationException("Skill hierarchy behavior has not been implemented");
+  }
+
+  @Override
+  public void manageDerivation() {
+    throw new UnsupportedOperationException("Skill hierarchy behavior has not been implemented");
+  }
+
+  @Override
+  public Item manipulate(Identity anyID, Identity methodID) {
+    throw new UnsupportedOperationException("Unimplemented method 'manipulate'");
+  }
+
+  @Override
+  public void manipulate(Identity anyID) {
+    throw new UnsupportedOperationException("Unimplemented method 'manipulate'");
   }
 }

@@ -23,12 +23,11 @@ HasHealth
 
     @Override
     public int attack() { return super.getAttack(); }
-    public int attackWith(int slotNum) { return attack(); }
-    public int attackWith(Identity anyID) { return attack(); }
-    public int attackBy(int slotNum) { return attack(); }
-    public int attackBy(Identity anyID) { return attack(); }
-    public int attackThroughRequired(int slotNum) { return attack(); }
-    public int attackThroughRequired(Identity anyID) { return attack(); }
+
+
+
+
+
 
     @Override
     public void getDamaged(int atkAmount) {

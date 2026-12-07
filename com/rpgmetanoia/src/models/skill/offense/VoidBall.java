@@ -11,7 +11,7 @@ import com.rpgmetanoia.src.blueprints.models.skill.type.*;
 public class VoidBall extends Skill
 implements
 Offensive,
-Derivative,
+Derivation,
 Unique,
 Ranged {
 
@@ -41,5 +41,15 @@ Ranged {
   }
   public void popBeh() {
     popBehavior();
+  }
+
+  @Override
+  public void attack(Identity anyID) {
+    throw new UnsupportedOperationException("Skill action has not been implemented");
+  }
+
+  @Override
+  public Identity referToOrigin() {
+    throw new UnsupportedOperationException("Skill hierarchy behavior has not been implemented");
   }
 }

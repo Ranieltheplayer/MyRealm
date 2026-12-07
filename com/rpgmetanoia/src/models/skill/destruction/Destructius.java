@@ -42,4 +42,19 @@ Area {
   public void popBeh() {
     popBehavior();
   }
+
+  @Override
+  public void destroy(Identity anyID) {
+    throw new UnsupportedOperationException("Skill action has not been implemented");
+  }
+
+  @Override
+  public Skill createDerivation() {
+    throw new UnsupportedOperationException("Skill hierarchy behavior has not been implemented");
+  }
+
+  @Override
+  public void manageDerivation() {
+    throw new UnsupportedOperationException("Skill hierarchy behavior has not been implemented");
+  }
 }

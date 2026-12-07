@@ -23,12 +23,6 @@ HasHealth
 
     @Override
     public int attack() { return super.getAttack(); }
-    public int attackWith(int slotNum) {}
-    public int attackWith(Identity anyID) {}
-    public int attackBy(int slotNum) {}
-    public int attackBy(Identity anyID) {}
-    public int attackThroughRequired(int slotNum) {}
-    public int attackThroughRequired(Identity anyID) {}
 
     @Override
     public void getDamaged(int atkAmount) {
@@ -39,10 +33,10 @@ HasHealth
     public void pushBeh(EntityBehavior behavior) { pushBehavior(behavior); }
     public void pushFamBeh() { pushFamilialBehavior(); }
 
-    public Skill returnSkill() { returnSkillSlot(0); }
+    public Skill returnSkill(int slot) { return returnSkillSlot(slot); }
     public EntityBehavior returnBeh(int slot) { return returnBehavior(slot); }
 
-    public Skill popAndReturnSkill() { popAndReturnSkillSlot(); }
+    public Skill popAndReturnSkill() { return popAndReturnSkillSlot(); }
     public EntityBehavior popAndReturnBeh() { return popAndReturnBehavior(); }
 
     public void popSkill() { popSkillSlot(); }

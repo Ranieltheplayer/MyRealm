@@ -1,4 +1,4 @@
-package com.rpgmetanoia.src.models.item.food;
+package com.rpgmetanoia.src.models.item.foods;
 
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.submodels.behavior.ItemBehavior;

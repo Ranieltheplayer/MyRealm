@@ -42,4 +42,14 @@ Specific {
   public void popBeh() {
     popBehavior();
   }
+
+  @Override
+  public void destroy(Identity anyID) {
+    throw new UnsupportedOperationException("Skill action has not been implemented");
+  }
+
+  @Override
+  public Identity referToOrigin() {
+    throw new UnsupportedOperationException("Skill hierarchy behavior has not been implemented");
+  }
 }

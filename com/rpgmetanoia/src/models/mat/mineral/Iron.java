@@ -1,4 +1,4 @@
-package com.rpgmetanoia.drc.models.mat.miner;
+package com.rpgmetanoia.src.models.mat.mineral;
 
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.Throwable;
 import com.rpgmetanoia.src.models.Identity;

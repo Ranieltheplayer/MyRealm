@@ -1,4 +1,4 @@
-package com.rpgmetanoia.drc.models.mat.fish;
+package com.rpgmetanoia.src.models.mat.fish;
 
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.Throwable;
 import com.rpgmetanoia.src.models.Identity;
