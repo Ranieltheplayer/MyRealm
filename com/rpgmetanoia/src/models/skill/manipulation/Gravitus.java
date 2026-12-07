@@ -3,7 +3,7 @@ package com.rpgmetanoia.src.models.skill.manipulation;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Item;
 import com.rpgmetanoia.src.common.models.Skill;
-import com.rpgmetanoia.src.common.models.submodels.behavior.SkillBehavior;
+import com.rpgmetanoia.src.behavior.types.SkillBehavior;
 
 import com.rpgmetanoia.src.blueprints.models.skill.coverage.*;
 import com.rpgmetanoia.src.blueprints.models.skill.hierarchy.*;

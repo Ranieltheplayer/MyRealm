@@ -3,7 +3,7 @@ package com.rpgmetanoia.src.models.mat.miscellaneous;
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.Throwable;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Material;
-import com.rpgmetanoia.src.common.models.submodels.behavior.MaterialBehavior;
+import com.rpgmetanoia.src.behavior.types.MaterialBehavior;
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.*;
 
 public class ABrokenDream extends Material

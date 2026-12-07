@@ -1,6 +1,6 @@
 package com.rpgmetanoia.src.common.models;
 
-import com.rpgmetanoia.src.common.models.submodels.behavior.MaterialBehavior;
+import com.rpgmetanoia.src.behavior.types.MaterialBehavior;
 import com.rpgmetanoia.src.models.Identity;
 
 public class Material {

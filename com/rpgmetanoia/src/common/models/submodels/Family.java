@@ -1,6 +1,6 @@
 package com.rpgmetanoia.src.common.models.submodels;
 
-import com.rpgmetanoia.src.common.models.submodels.behavior.EntityBehavior;
+import com.rpgmetanoia.src.behavior.types.EntityBehavior;
 import com.rpgmetanoia.src.models.Identity;
 
 public class Family {

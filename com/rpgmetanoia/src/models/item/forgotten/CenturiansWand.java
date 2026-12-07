@@ -1,7 +1,7 @@
 package com.rpgmetanoia.src.models.item.forgotten;
 
 import com.rpgmetanoia.src.models.Identity;
-import com.rpgmetanoia.src.common.models.submodels.behavior.ItemBehavior;
+import com.rpgmetanoia.src.behavior.types.ItemBehavior;
 import com.rpgmetanoia.src.models.family.rarity.Epic;
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.*;

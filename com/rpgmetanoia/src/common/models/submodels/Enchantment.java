@@ -1,6 +1,6 @@
 package com.rpgmetanoia.src.common.models.submodels;
 
-import com.rpgmetanoia.src.common.models.submodels.behavior.EnchantmentBehavior;
+import com.rpgmetanoia.src.behavior.types.EnchantmentBehavior;
 import com.rpgmetanoia.src.models.Identity;
 
 public class Enchantment {

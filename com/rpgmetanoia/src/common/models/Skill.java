@@ -1,6 +1,6 @@
 package com.rpgmetanoia.src.common.models;
 
-import com.rpgmetanoia.src.common.models.submodels.behavior.SkillBehavior;
+import com.rpgmetanoia.src.behavior.types.SkillBehavior;
 import com.rpgmetanoia.src.models.Identity;
 
 public class Skill {

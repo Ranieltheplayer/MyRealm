@@ -3,7 +3,7 @@ package com.rpgmetanoia.src.models.enchant.weapon;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.blueprints.models.enchantment.*;
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
-import com.rpgmetanoia.src.common.models.submodels.behavior.EnchantmentBehavior;
+import com.rpgmetanoia.src.behavior.types.EnchantmentBehavior;
 
 public class UniverseKnocker extends Enchantment
 implements 

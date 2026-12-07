@@ -3,12 +3,12 @@ package com.rpgmetanoia.src.models.entity.systementity.log;
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.entity.*;
 import com.rpgmetanoia.src.models.Identity;
-import com.rpgmetanoia.src.common.models.submodels.behavior.EntityBehavior;
+import com.rpgmetanoia.src.behavior.types.EntityBehavior;
 
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.entity.*;
 import com.rpgmetanoia.src.models.Identity;
-import com.rpgmetanoia.src.common.models.submodels.behavior.EntityBehavior;
+import com.rpgmetanoia.src.behavior.types.EntityBehavior;
 
 public class DelaCruz extends Entity 
 implements 

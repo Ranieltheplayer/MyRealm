@@ -1,7 +1,7 @@
 package com.rpgmetanoia.src.common.models;
 
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
-import com.rpgmetanoia.src.common.models.submodels.behavior.EquipmentBehavior;
+import com.rpgmetanoia.src.behavior.types.EquipmentBehavior;
 import com.rpgmetanoia.src.models.Identity;
 
 public class Equipment {

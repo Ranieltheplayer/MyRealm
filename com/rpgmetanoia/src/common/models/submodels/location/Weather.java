@@ -1,6 +1,6 @@
 package com.rpgmetanoia.src.common.models.submodels.location;
 
-import com.rpgmetanoia.src.common.models.submodels.behavior.WeatherBehavior;
+import com.rpgmetanoia.src.behavior.types.WeatherBehavior;
 import com.rpgmetanoia.src.models.Identity;
 
 public class Weather {

@@ -2,7 +2,7 @@ package com.rpgmetanoia.src.models.equip.amulet.others;
 
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
-import com.rpgmetanoia.src.common.models.submodels.behavior.EquipmentBehavior;
+import com.rpgmetanoia.src.behavior.types.EquipmentBehavior;
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
 import com.rpgmetanoia.src.models.equip.amulet.AmuletEquipment;
 import com.rpgmetanoia.src.models.family.equipment.*;
