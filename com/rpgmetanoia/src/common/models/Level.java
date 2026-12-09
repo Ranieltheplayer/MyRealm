@@ -29,6 +29,6 @@ public class Level implements Serializable {
 
     public void removeExperience(int amount) {
         if (amount < 0) throw new IllegalArgumentException("Experience amount cannot be negative.");
-        exp = Math.max(0, exp - amount);
+        exp = amount >= exp ? 0 : exp - amount;
     }
 }

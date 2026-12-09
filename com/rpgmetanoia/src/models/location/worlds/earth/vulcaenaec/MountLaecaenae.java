@@ -1,5 +1,4 @@
-package com.rpgmetanoia.src.models.location.worlds.earth.
-vulcaenaec;
+package com.rpgmetanoia.src.models.location.worlds.earth.vulcaenaec;
 
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.submodels.location.Weather;

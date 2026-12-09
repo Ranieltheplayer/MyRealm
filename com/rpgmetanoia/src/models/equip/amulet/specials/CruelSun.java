@@ -13,8 +13,7 @@ Special
 {
 
     public CruelSun(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(1);
+        super(enchantmentCapacity, behaviorCapacity, 1);
     }
 
     @Override

@@ -14,8 +14,7 @@ Offense
 {
 
     public NotSoBadSword(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(30);
+        super(enchantmentCapacity, behaviorCapacity, 30);
     }
 
     @Override

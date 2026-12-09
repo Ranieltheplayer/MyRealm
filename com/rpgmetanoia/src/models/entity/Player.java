@@ -17,20 +17,14 @@ HasCurrency,
 CanObtain,
 CanEquip
 {
-    Family playerFamily;
-
     public Player(int equipmentSlots, int inventorySlots, int itemSlots, int SkillSlot, int behaviorSlots) {
         super(equipmentSlots, inventorySlots, itemSlots, SkillSlot, behaviorSlots);
-        this.playerFamily = new Family();
-        setFamily(playerFamily);
     }
 
     public Player(int hp, int defense, int attack, int attackSpeed, int speed,
                      int iq, int eq, int flexibility, int agility, int coordination, Family family) {
         super(hp, defense, attack, attackSpeed, speed,
-              iq, eq, flexibility, agility, coordination);
-        this.playerFamily = family == null ? new Family() : family;
-        setFamily(playerFamily);
+              iq, eq, flexibility, agility, coordination, family);
     }
 
     @Override

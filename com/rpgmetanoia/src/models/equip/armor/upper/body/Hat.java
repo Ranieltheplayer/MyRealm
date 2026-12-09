@@ -12,8 +12,7 @@ UpperArmor
 {
 
     public Hat() {
-        super();
-        setDurability(1);
+        super(0, 0, 1);
     }
 
     @Override

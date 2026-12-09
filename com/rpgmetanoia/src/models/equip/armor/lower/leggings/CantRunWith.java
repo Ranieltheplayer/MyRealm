@@ -1,4 +1,4 @@
-package com.rpgmetanoia.src.models.equip.armor.upper.leggings;
+package com.rpgmetanoia.src.models.equip.armor.lower.leggings;
 
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
@@ -14,8 +14,7 @@ LowerArmor
 {
 
     public CantRunWith(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(50);
+        super(enchantmentCapacity, behaviorCapacity, 50);
     }
 
     @Override

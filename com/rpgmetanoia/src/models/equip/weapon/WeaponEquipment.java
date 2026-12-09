@@ -19,6 +19,10 @@ public abstract class WeaponEquipment extends Equipment
         super(enchantmentCapacity, behaviorCapacity);
     }
 
+    protected WeaponEquipment(int enchantmentCapacity, int behaviorCapacity, int durability) {
+        super(enchantmentCapacity, behaviorCapacity, durability);
+    }
+
     @Override
     public void enhance(int amount) {
         addEnhanceAmount(amount);

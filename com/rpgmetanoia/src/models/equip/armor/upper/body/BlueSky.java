@@ -14,8 +14,7 @@ UpperArmor
 {
 
     public BlueSky(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(50);
+        super(enchantmentCapacity, behaviorCapacity, 50);
     }
 
     @Override

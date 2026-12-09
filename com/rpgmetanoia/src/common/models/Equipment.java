@@ -18,8 +18,13 @@ public class Equipment {
     }
 
     public Equipment(int enchantmentCapacity, int behaviorCapacity) {
+        this(enchantmentCapacity, behaviorCapacity, 0);
+    }
+
+    public Equipment(int enchantmentCapacity, int behaviorCapacity, int durability) {
         enchantments = new Enchantment[Math.max(0, enchantmentCapacity)];
         behavior = new EquipmentBehavior[Math.max(0, behaviorCapacity)];
+        this.durability = Math.max(0, durability);
     }
 
     private void generateIdentity(int id, String name) {

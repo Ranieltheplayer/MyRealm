@@ -11,8 +11,7 @@ public class UnbreakableOne extends ArmorEquipment
         implements Diamond, UpperArmor {
 
     public UnbreakableOne(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(50);
+        super(enchantmentCapacity, behaviorCapacity, 50);
     }
 
     @Override

@@ -19,6 +19,10 @@ public abstract class SpecialEquipment extends Equipment
         super(enchantmentCapacity, behaviorCapacity);
     }
 
+    protected SpecialEquipment(int enchantmentCapacity, int behaviorCapacity, int durability) {
+        super(enchantmentCapacity, behaviorCapacity, durability);
+    }
+
     @Override
     public void enhance(int amount) {
         addEnhanceAmount(amount);

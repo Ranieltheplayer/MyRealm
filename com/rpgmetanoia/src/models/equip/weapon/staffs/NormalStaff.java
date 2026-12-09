@@ -14,8 +14,7 @@ Offense
 {
 
     public NormalStaff(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(15);
+        super(enchantmentCapacity, behaviorCapacity, 15);
     }
 
     @Override

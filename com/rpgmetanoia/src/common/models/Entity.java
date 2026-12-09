@@ -8,7 +8,7 @@ import com.rpgmetanoia.src.common.models.submodels.Family;
 public class Entity {
     private final Identity identity = new Identity();
     private final Level levels = new Level();
-    private Family entityFamily = new Family();
+    private Family entityFamily;
     
     private int hp;
     private int def;
@@ -39,6 +39,12 @@ public class Entity {
 
     public Entity(int equipmentSlots, int inventorySlots, int itemSlots,
                   int skillSlots, int behaviorSlots) {
+        this(equipmentSlots, inventorySlots, itemSlots, skillSlots, behaviorSlots, new Family());
+    }
+
+    protected Entity(int equipmentSlots, int inventorySlots, int itemSlots,
+                     int skillSlots, int behaviorSlots, Family family) {
+        entityFamily = family == null ? new Family() : family;
         this.equipCounter = 0;
         this.invCounter = 0;
         this.itemCounter = 0;
@@ -54,8 +60,15 @@ public class Entity {
 
     public Entity(int hp, int defense, int attack, int attackSpeed, int speed,
                   int iq, int eq, int flexibility, int agility, int coordination) {
-        this();
-        setHP(hp);
+        this(hp, defense, attack, attackSpeed, speed, iq, eq, flexibility, agility,
+             coordination, new Family());
+    }
+
+    protected Entity(int hp, int defense, int attack, int attackSpeed, int speed,
+                     int iq, int eq, int flexibility, int agility, int coordination,
+                     Family family) {
+        this(0, 0, 0, 0, 0, family);
+        this.hp = Math.max(0, hp);
         this.def = defense;
         this.atk = attack;
         this.atkSpd = attackSpeed;
@@ -79,6 +92,7 @@ public class Entity {
     public void setFamily(Family family) { setEntityFamily(family); }
     public void generateID(int id, String name) { generateIdentity(id, name); }
     public Identity getIdentity() { return identity; }
+    public Level getLevel() { return levels; }
     public int getHP() { return hp; }
     public void setHP(int hp) { this.hp = Math.max(0, hp); }
     public int getDefense() { return def; }

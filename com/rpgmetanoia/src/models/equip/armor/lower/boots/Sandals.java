@@ -1,4 +1,4 @@
-package com.rpgmetanoia.src.models.equip.armor.upper.leggings;
+package com.rpgmetanoia.src.models.equip.armor.lower.boots;
 
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.blueprints.models.equipment.*;
@@ -12,8 +12,7 @@ LowerArmor
 {
 
     public Sandals() {
-        super();
-        setDurability(1);
+        super(0, 0, 1);
     }
 
     @Override

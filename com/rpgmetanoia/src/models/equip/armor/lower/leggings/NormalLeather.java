@@ -1,4 +1,4 @@
-package com.rpgmetanoia.src.models.equip.armor.upper.leggings;
+package com.rpgmetanoia.src.models.equip.armor.lower.leggings;
 
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
@@ -14,8 +14,7 @@ LowerArmor
 {
 
     public NormalLeather(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(10);
+        super(enchantmentCapacity, behaviorCapacity, 10);
     }
 
     @Override

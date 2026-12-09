@@ -1,4 +1,4 @@
-package com.rpgmetanoia.src.models.equip.special.special;
+package com.rpgmetanoia.src.models.equip.special.magicals;
 
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
@@ -12,8 +12,7 @@ Special
 {
 
     public NotSoLittleFairy(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(1);
+        super(enchantmentCapacity, behaviorCapacity, 1);
     }
 
     @Override

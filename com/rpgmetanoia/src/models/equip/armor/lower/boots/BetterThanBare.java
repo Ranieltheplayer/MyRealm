@@ -1,4 +1,4 @@
-package com.rpgmetanoia.src.models.equip.armor.upper.boots;
+package com.rpgmetanoia.src.models.equip.armor.lower.boots;
 
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
@@ -14,8 +14,7 @@ LowerArmor
 {
 
     public BetterThanBare(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(5);
+        super(enchantmentCapacity, behaviorCapacity, 5);
     }
 
     @Override

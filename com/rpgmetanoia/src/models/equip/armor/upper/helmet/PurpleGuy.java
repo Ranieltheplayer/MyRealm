@@ -14,8 +14,7 @@ UpperArmor
 {
 
     public PurpleGuy(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(40);
+        super(enchantmentCapacity, behaviorCapacity, 40);
     }
 
     @Override

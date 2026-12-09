@@ -14,8 +14,7 @@ Offense
 {
 
     public NeedlyStaff(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(10);
+        super(enchantmentCapacity, behaviorCapacity, 10);
     }
 
     @Override

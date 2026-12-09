@@ -14,8 +14,7 @@ Offense
 {
 
     public PurpleGuysSword(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(45);
+        super(enchantmentCapacity, behaviorCapacity, 45);
     }
 
     @Override

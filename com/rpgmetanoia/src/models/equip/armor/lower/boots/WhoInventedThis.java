@@ -1,4 +1,4 @@
-package com.rpgmetanoia.src.models.equip.armor.upper.boots;
+package com.rpgmetanoia.src.models.equip.armor.lower.boots;
 
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
@@ -14,8 +14,7 @@ LowerArmor
 {
 
     public WhoInventedThis(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(45);
+        super(enchantmentCapacity, behaviorCapacity, 45);
     }
 
     @Override

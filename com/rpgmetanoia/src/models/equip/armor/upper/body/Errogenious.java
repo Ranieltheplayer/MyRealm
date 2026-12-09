@@ -14,8 +14,7 @@ UpperArmor
 {
 
     public Errogenious(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(25);
+        super(enchantmentCapacity, behaviorCapacity, 25);
     }
 
     @Override

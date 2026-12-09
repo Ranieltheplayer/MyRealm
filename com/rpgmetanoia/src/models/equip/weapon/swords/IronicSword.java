@@ -14,8 +14,7 @@ Offense
 {
 
     public IronicSword(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(35);
+        super(enchantmentCapacity, behaviorCapacity, 35);
     }
 
     @Override

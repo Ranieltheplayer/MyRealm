@@ -14,8 +14,7 @@ Offense
 {
 
     public StonyWord(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(20);
+        super(enchantmentCapacity, behaviorCapacity, 20);
     }
 
     @Override

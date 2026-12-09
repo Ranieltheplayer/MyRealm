@@ -1,4 +1,4 @@
-package com.rpgmetanoia.src.models.equip.armor.upper.leggings;
+package com.rpgmetanoia.src.models.equip.armor.lower.leggings;
 
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
@@ -14,8 +14,7 @@ LowerArmor
 {
 
     public MoreGrieving(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(20);
+        super(enchantmentCapacity, behaviorCapacity, 20);
     }
 
     @Override

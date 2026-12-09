@@ -14,8 +14,7 @@ Offense
 {
 
     public ChildsSword(int enchantmentCapacity, int behaviorCapacity) {
-        super(enchantmentCapacity, behaviorCapacity);
-        setDurability(5);
+        super(enchantmentCapacity, behaviorCapacity, 5);
     }
 
     @Override
