@@ -1,7 +1,6 @@
 package com.rpgmetanoia.src.models.item.orbs;
 
 import com.rpgmetanoia.src.models.Identity;
-import com.rpgmetanoia.src.behavior.types.ItemBehavior;
 import com.rpgmetanoia.src.models.family.rarity.Omnipotence;
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.*;
@@ -24,16 +23,8 @@ Obtainable
 
     public int getBehCount() { return getBehaviorCount(); }
 
-    public void pushBehavior(ItemBehavior itemBehavior) {
-        super.pushBehavior(itemBehavior);
-    }
-    public ItemBehavior returnBehavior(int slot) {
-        return super.returnBehavior(slot);
-    }
-    public ItemBehavior popAndReturnBehavior() {
-        return super.popAndReturnBehavior();
-    }
-    public void popBehavior() {
-        super.popBehavior();
-    }
+
+
+
+
 }

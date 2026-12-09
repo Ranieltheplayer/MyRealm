@@ -3,7 +3,6 @@ package com.rpgmetanoia.src.models.enchant.armor;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.blueprints.models.enchantment.*;
 import com.rpgmetanoia.src.common.models.submodels.Enchantment;
-import com.rpgmetanoia.src.behavior.types.EnchantmentBehavior;
 
 public class MageFav extends Enchantment
 implements 
@@ -27,16 +26,8 @@ Permanent
         return getBehaviorCount();
     }
 
-    public void pushBehavior(EnchantmentBehavior behavior) {
-        super.pushBehavior(behavior);
-    }
-    public EnchantmentBehavior returnBehavior(int slot) {
-        return super.returnBehavior(slot);
-    }
-    public EnchantmentBehavior popAndReturnBehavior() {
-        return super.popAndReturnBehavior();
-    }
-    public void popBehavior() {
-        super.popBehavior();
-    }
+
+
+
+
 }

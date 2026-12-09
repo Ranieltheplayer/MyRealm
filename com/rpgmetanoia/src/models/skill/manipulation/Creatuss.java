@@ -3,7 +3,6 @@ package com.rpgmetanoia.src.models.skill.manipulation;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Item;
 import com.rpgmetanoia.src.common.models.Skill;
-import com.rpgmetanoia.src.behavior.types.SkillBehavior;
 
 import com.rpgmetanoia.src.blueprints.models.skill.coverage.*;
 import com.rpgmetanoia.src.blueprints.models.skill.hierarchy.*;
@@ -31,18 +30,10 @@ Area {
     return getBehaviorCount();
   }
   
-  public void pushBehavior(SkillBehavior behavior) {
-    super.pushBehavior(behavior);
-  }
-  public SkillBehavior returnBehavior(int slot) {
-    return super.returnBehavior(slot);
-  }
-  public SkillBehavior popAndReturnBehavior() {
-    return super.popAndReturnBehavior();
-  }
-  public void popBehavior() {
-    super.popBehavior();
-  }
+
+
+
+
 
   @Override
   public Skill createDerivation() {
