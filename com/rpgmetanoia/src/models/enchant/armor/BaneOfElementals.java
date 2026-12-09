@@ -26,8 +26,4 @@ Permanent
         return getBehaviorCount();
     }
 
-
-
-
-
 }
