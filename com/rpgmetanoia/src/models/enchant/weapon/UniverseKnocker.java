@@ -16,10 +16,10 @@ Permanent
         super(behaviorCapacity);
     }
 
-    public void genID(int id, String name) {
-        generateID(id, name);
+    public void genId(int id, String name) {
+        generateId(id, name);
     }
-    public Identity getID() {
+    public Identity getId() {
         return getIdentity();
     }
 
@@ -27,16 +27,16 @@ Permanent
         return getBehaviorCount();
     }
 
-    public void pushBeh(EnchantmentBehavior behavior) {
-        pushBehavior(behavior);
+    public void pushBehavior(EnchantmentBehavior behavior) {
+        super.pushBehavior(behavior);
     }
-    public EnchantmentBehavior returnBeh(int slot) {
-        return returnBehavior(slot);
+    public EnchantmentBehavior returnBehavior(int slot) {
+        return super.returnBehavior(slot);
     }
-    public EnchantmentBehavior popAndReturnBeh() {
-        return popAndReturnBehavior();
+    public EnchantmentBehavior popAndReturnBehavior() {
+        return super.popAndReturnBehavior();
     }
-    public void popBeh() {
-        popBehavior();
+    public void popBehavior() {
+        super.popBehavior();
     }
 }

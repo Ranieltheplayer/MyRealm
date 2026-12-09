@@ -17,20 +17,20 @@ public class Family {
     }
 
     private void generateIdentity(int id, String name) {
-        identity.setID(id);
+        identity.setId(id);
         identity.setName(name);
     }
 
-    public void generateID(int id, String name) {
+    public void generateId(int id, String name) {
         generateIdentity(id, name);
     }
 
     public Identity getIdentity() { return identity; }
     public int getBehaviorCount() { return behaviorCounter; }
 
-    public void pushBehavior(EntityBehavior EntityBehavior) {
-        if (EntityBehavior != null && behaviorCounter < behavior.length) {
-            behavior[behaviorCounter++] = EntityBehavior;
+    public void pushBehavior(EntityBehavior entityBehavior) {
+        if (entityBehavior != null && behaviorCounter < behavior.length) {
+            behavior[behaviorCounter++] = entityBehavior;
         }
     }
 

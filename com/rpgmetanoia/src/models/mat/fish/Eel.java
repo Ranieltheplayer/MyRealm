@@ -18,10 +18,10 @@ Throwable
     super(behaviorCapacity);
   }
   
-  public void genID(int id, String name) {
-    generateID(id, name);
+  public void genId(int id, String name) {
+    generateId(id, name);
   }
-  public Identity getID() {
+  public Identity getId() {
     return getIdentity();
   }
   
@@ -29,16 +29,16 @@ Throwable
     return getBehaviorCount();
   }
   
-  public void pushBeh(MaterialBehavior behavior) {
-    pushBehavior(behavior);
+  public void pushBehavior(MaterialBehavior behavior) {
+    super.pushBehavior(behavior);
   }
-  public MaterialBehavior returnBeh(int slot) {
-    return returnBehavior(slot);
+  public MaterialBehavior returnBehavior(int slot) {
+    return super.returnBehavior(slot);
   }
-  public MaterialBehavior popAndReturnBeh() {
-    return popAndReturnBehavior();
+  public MaterialBehavior popAndReturnBehavior() {
+    return super.popAndReturnBehavior();
   }
-  public void popBeh() {
-    popBehavior();
+  public void popBehavior() {
+    super.popBehavior();
   }
 }

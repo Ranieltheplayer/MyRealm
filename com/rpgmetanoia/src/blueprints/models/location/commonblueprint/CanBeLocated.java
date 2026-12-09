@@ -4,12 +4,12 @@ import com.rpgmetanoia.src.models.Identity;
 
 public interface CanBeLocated {
     boolean canBeLocated();
-    boolean canBeLocatedWith(Identity anyID);
-    boolean canBeLocatedThrough(Identity anyID);
+    boolean canBeLocatedWith(Identity anyId);
+    boolean canBeLocatedThrough(Identity anyId);
     boolean canBeLocatedBy(Identity locateMethod);
     int locateLimit();
     CanBeLocated locate();
-    CanBeLocated locateWith(Identity anyID);
-    CanBeLocated locateBy(Identity locateMethodID);
+    CanBeLocated locateWith(Identity anyId);
+    CanBeLocated locateBy(Identity locateMethodId);
     CanBeLocated locateThroughRequired();
 }

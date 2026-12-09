@@ -19,10 +19,10 @@ Area {
     super(behaviorCapacity);
   }
 
-  public void genID(int id, String name) {
-    generateID(id, name);
+  public void genId(int id, String name) {
+    generateId(id, name);
   }
-  public Identity getID() {
+  public Identity getId() {
     return getIdentity();
   }
   
@@ -30,21 +30,21 @@ Area {
     return getBehaviorCount();
   }
   
-  public void pushBeh(SkillBehavior behavior) {
-    pushBehavior(behavior);
+  public void pushBehavior(SkillBehavior behavior) {
+    super.pushBehavior(behavior);
   }
-  public SkillBehavior returnBeh(int slot) {
-    return returnBehavior(slot);
+  public SkillBehavior returnBehavior(int slot) {
+    return super.returnBehavior(slot);
   }
-  public SkillBehavior popAndReturnBeh() {
-    return popAndReturnBehavior();
+  public SkillBehavior popAndReturnBehavior() {
+    return super.popAndReturnBehavior();
   }
-  public void popBeh() {
-    popBehavior();
+  public void popBehavior() {
+    super.popBehavior();
   }
 
   @Override
-  public void destroy(Identity anyID) {
+  public void destroy(Identity anyId) {
     throw new UnsupportedOperationException("Skill action has not been implemented");
   }
 

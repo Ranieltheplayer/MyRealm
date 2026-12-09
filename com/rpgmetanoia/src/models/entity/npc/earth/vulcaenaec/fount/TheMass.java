@@ -10,8 +10,8 @@ CanBeDamaged,
 CanAttack,
 HasHealth
 {
-    public TheMass(int SkillSlot, int behaviorSlots) {
-        super(0, 0, 0, SkillSlot, behaviorSlots);
+    public TheMass(int skillSlot, int behaviorSlots) {
+        super(0, 0, 0, skillSlot, behaviorSlots);
     }
 
     public TheMass(int hp, int defense, int attack, int attackSpeed, int speed,
@@ -25,19 +25,19 @@ HasHealth
 
     @Override
     public void getDamaged(int atkAmount) {
-        super.setHP( super.getHP()-atkAmount );
+        super.setHp( super.getHp()-atkAmount );
     }
 
     public void pushSkill(Skill skill) { pushSkillSlot(skill); }
-    public void pushBeh(EntityBehavior behavior) { pushBehavior(behavior); }
-    public void pushFamBeh() { pushFamilialBehavior(); }
+    public void pushBehavior(EntityBehavior behavior) { super.pushBehavior(behavior); }
+    public void pushFamilialBehavior() { super.pushFamilialBehavior(); }
 
     public Skill returnSkill(int slot) { return returnSkillSlot(slot); }
-    public EntityBehavior returnBeh(int slot) { return returnBehavior(slot); }
+    public EntityBehavior returnBehavior(int slot) { return super.returnBehavior(slot); }
 
     public Skill popAndReturnSkill() { return popAndReturnSkillSlot(); }
-    public EntityBehavior popAndReturnBeh() { return popAndReturnBehavior(); }
+    public EntityBehavior popAndReturnBehavior() { return super.popAndReturnBehavior(); }
 
     public void popSkill() { popSkillSlot(); }
-    public void popBeh() { popBehavior(); }
+    public void popBehavior() { super.popBehavior(); }
 }

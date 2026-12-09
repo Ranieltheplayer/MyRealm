@@ -10,19 +10,19 @@ public class Cat1Stormy extends Weather {
         super(behaviorCapacity);
     }
 
-    public void genID(int id, String name) { generateID(id, name); }
-    public Identity getID() { return getIdentity(); }
+    public void genId(int id, String name) { generateId(id, name); }
+    public Identity getId() { return getIdentity(); }
 
-    public void pushBeh(WeatherBehavior envBehavior) {
-        pushBehavior(envBehavior);
+    public void pushBehavior(WeatherBehavior envBehavior) {
+        super.pushBehavior(envBehavior);
     }
-    public WeatherBehavior returnBeh(int behaviorSlot) {
-        return returnBehavior(behaviorSlot);
+    public WeatherBehavior returnBehavior(int behaviorSlot) {
+        return super.returnBehavior(behaviorSlot);
     }
-    public WeatherBehavior popAndReturnBeh() {
-        return popAndReturnBehavior();
+    public WeatherBehavior popAndReturnBehavior() {
+        return super.popAndReturnBehavior();
     }
-    public void popBeh() {
-        popBehavior();
+    public void popBehavior() {
+        super.popBehavior();
     }
 }

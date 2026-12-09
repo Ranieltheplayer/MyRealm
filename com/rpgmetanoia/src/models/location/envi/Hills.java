@@ -10,19 +10,19 @@ public class Hills extends Environment {
         super(behaviorCapacity);
     }
 
-    public void genID(int id, String name) { generateID(id, name); }
-    public Identity getID() { return getIdentity(); }
+    public void genId(int id, String name) { generateId(id, name); }
+    public Identity getId() { return getIdentity(); }
 
-    public void pushBeh(EnvironmentBehavior envBehavior) {
-        pushBehavior(envBehavior);
+    public void pushBehavior(EnvironmentBehavior envBehavior) {
+        super.pushBehavior(envBehavior);
     }
-    public EnvironmentBehavior returnBeh(int behaviorSlot) {
-        return returnBehavior(behaviorSlot);
+    public EnvironmentBehavior returnBehavior(int behaviorSlot) {
+        return super.returnBehavior(behaviorSlot);
     }
-    public EnvironmentBehavior popAndReturnBeh() {
-        return popAndReturnBehavior();
+    public EnvironmentBehavior popAndReturnBehavior() {
+        return super.popAndReturnBehavior();
     }
-    public void popBeh() {
-        popBehavior();
+    public void popBehavior() {
+        super.popBehavior();
     }
 }

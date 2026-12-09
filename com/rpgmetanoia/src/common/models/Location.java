@@ -25,11 +25,11 @@ public class Location {
     }
 
     private void generateIdentity(int id, String name) {
-        identity.setID(id);
+        identity.setId(id);
         identity.setName(name);
     }
 
-    public void generateID(int id, String name) {
+    public void generateId(int id, String name) {
         generateIdentity(id, name);
     }
 

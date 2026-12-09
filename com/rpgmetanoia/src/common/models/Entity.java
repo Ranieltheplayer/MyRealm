@@ -85,16 +85,16 @@ public class Entity {
     }
 
     private void generateIdentity(int id, String name) {
-        identity.setID(id);
+        identity.setId(id);
         identity.setName(name);
     }
 
     public void setFamily(Family family) { setEntityFamily(family); }
-    public void generateID(int id, String name) { generateIdentity(id, name); }
+    public void generateId(int id, String name) { generateIdentity(id, name); }
     public Identity getIdentity() { return identity; }
     public Level getLevel() { return levels; }
-    public int getHP() { return hp; }
-    public void setHP(int hp) { this.hp = Math.max(0, hp); }
+    public int getHp() { return hp; }
+    public void setHp(int hp) { this.hp = Math.max(0, hp); }
     public int getDefense() { return def; }
     public void setDefense(int def) { this.def = def; }
     public int getAttack() { return atk; }
@@ -103,10 +103,10 @@ public class Entity {
     public void setAttackSpeed(int atkSpd) { this.atkSpd = atkSpd; }
     public int getSpeed() { return spd; }
     public void setSpeed(int spd) { this.spd = spd; }
-    public int getIQ() { return iq; }
-    public void setIQ(int iq) { this.iq = iq; }
-    public int getEQ() { return eq; }
-    public void setEQ(int eq) { this.eq = eq; }
+    public int getIq() { return iq; }
+    public void setIq(int iq) { this.iq = iq; }
+    public int getEq() { return eq; }
+    public void setEq(int eq) { this.eq = eq; }
     public int getFlexibility() { return flexibility; }
     public void setFlexibility(int flexibility) { this.flexibility = flexibility; }
     public int getAgility() { return agility; }

@@ -17,8 +17,8 @@ HasCurrency,
 CanObtain,
 CanEquip
 {
-    public Player(int equipmentSlots, int inventorySlots, int itemSlots, int SkillSlot, int behaviorSlots) {
-        super(equipmentSlots, inventorySlots, itemSlots, SkillSlot, behaviorSlots);
+    public Player(int equipmentSlots, int inventorySlots, int itemSlots, int skillSlot, int behaviorSlots) {
+        super(equipmentSlots, inventorySlots, itemSlots, skillSlot, behaviorSlots);
     }
 
     public Player(int hp, int defense, int attack, int attackSpeed, int speed,
@@ -32,31 +32,31 @@ CanEquip
 
     @Override
     public void getDamaged(int atkAmount) {
-        setHP(getHP() - Math.max(0, atkAmount));
+        setHp(getHp() - Math.max(0, atkAmount));
     }
 
     public void pushEq(Equipment equip) { pushEquip(equip); }
     public void pushItem(Item object) { pushObj(object); }
     public void pushMat(Material item) { pushIt(item); }
     public void pushS(Skill skill) { pushSkillSlot(skill); }
-    public void pushBeh(EntityBehavior behavior) { pushBehavior(behavior); }
-    public void pushFamBeh() { pushFamilialBehavior(); }
+    public void pushBehavior(EntityBehavior behavior) { super.pushBehavior(behavior); }
+    public void pushFamilialBehavior() { super.pushFamilialBehavior(); }
 
     public Equipment returnEq(int slot) { return returnEquip(slot); }
     public Item returnItem(int slot) { return returnObj(slot); }
     public Material returnMaterial(int slot) { return returnIt(slot); }
     public Skill returnS() { return returnSkillSlot(0); }
-    public EntityBehavior returnBeh(int slot) { return returnBehavior(slot); }
+    public EntityBehavior returnBehavior(int slot) { return super.returnBehavior(slot); }
 
     public Equipment popAndReturnEq() { return popAndReturnEquip(); }
     public Item popAndReturnItem() { return popAndReturnObj(); }
     public Material popAndReturnMat() { return popAndReturnIt(); }
     public Skill popAndReturnS() { return popAndReturnSkillSlot(); }
-    public EntityBehavior popAndReturnBeh() { return popAndReturnBehavior(); }
+    public EntityBehavior popAndReturnBehavior() { return super.popAndReturnBehavior(); }
 
     public void popEq() { popEquip(); }
     public void popItem() { popObj(); }
     public void popMat() { popIt(); }
     public void popSkill() { popSkillSlot(); }
-    public void popBeh() { popBehavior(); }
+    public void popBehavior() { super.popBehavior(); }
 }

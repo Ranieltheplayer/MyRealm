@@ -10,19 +10,19 @@ public class Paranormal extends Stability {
         super(behaviorCapacity);
     }
 
-    public void genID(int id, String name) { generateID(id, name); }
-    public Identity getID() { return getIdentity(); }
+    public void genId(int id, String name) { generateId(id, name); }
+    public Identity getId() { return getIdentity(); }
 
-    public void pushBeh(StabilityBehavior envBehavior) {
-        pushBehavior(envBehavior);
+    public void pushBehavior(StabilityBehavior envBehavior) {
+        super.pushBehavior(envBehavior);
     }
-    public StabilityBehavior returnBeh(int behaviorSlot) {
-        return returnBehavior(behaviorSlot);
+    public StabilityBehavior returnBehavior(int behaviorSlot) {
+        return super.returnBehavior(behaviorSlot);
     }
-    public StabilityBehavior popAndReturnBeh() {
-        return popAndReturnBehavior();
+    public StabilityBehavior popAndReturnBehavior() {
+        return super.popAndReturnBehavior();
     }
-    public void popBeh() {
-        popBehavior();
+    public void popBehavior() {
+        super.popBehavior();
     }
 }

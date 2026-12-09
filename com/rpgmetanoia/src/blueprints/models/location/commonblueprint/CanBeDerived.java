@@ -4,10 +4,10 @@ import com.rpgmetanoia.src.models.Identity;
 
 public interface CanBeDerived {
     boolean derivable();
-    boolean derivable(Identity anyID);
+    boolean derivable(Identity anyId);
     boolean derivable(Identity[] anyIDs);
     int deriveLimit();
     CanBeDerived derive();
-    CanBeDerived deriveFrom(Identity anyID);
+    CanBeDerived deriveFrom(Identity anyId);
     CanBeDerived deriveFromGroup(Identity[] anyIDs);
 }

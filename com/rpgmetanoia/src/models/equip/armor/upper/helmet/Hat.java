@@ -18,8 +18,8 @@ UpperArmor
     @Override
     public int getArmorValue() { return 1 + getEnhanceAmount(); }
 
-    public void genID(int id, String name) { generateID(id, name); }
-    public Identity getID() { return getIdentity(); }
+    public void genId(int id, String name) { generateId(id, name); }
+    public Identity getId() { return getIdentity(); }
     public int getDura() { return getDurability(); }
  public int getEnhAmount() { return getEnhanceAmount(); }
     public void setEnhAmount(int newAmount) { setEnhanceAmount(newAmount); }

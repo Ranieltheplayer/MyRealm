@@ -4,9 +4,9 @@ import com.rpgmetanoia.src.models.Identity;
 
 public interface Normal {
   boolean isOverridable();
-  boolean isOverridable(Identity behaviorID);
+  boolean isOverridable(Identity behaviorId);
   boolean isOverridable(Identity[] behaviorIDs);
   void overrideBehavior();
-  void overrideBehavior(Identity behaviorID);
+  void overrideBehavior(Identity behaviorId);
   void overrideBehavior(Identity[] behaviorIDs);
 }

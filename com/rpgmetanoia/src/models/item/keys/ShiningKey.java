@@ -18,6 +18,6 @@ Obtainable
         super(0);
     }
 
-    public void genID(int id, String name) { generateID(id, name); }
-    public Identity getID() { return getIdentity(); }
+    public void genId(int id, String name) { generateId(id, name); }
+    public Identity getId() { return getIdentity(); }
 }

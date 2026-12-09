@@ -9,10 +9,10 @@ public class Vulcaenae extends Continent {
     super(capacity);
   }
   
-  public void genID(int id, String name) {
-    generateID(id, name);
+  public void genId(int id, String name) {
+    generateId(id, name);
   }
-  public Identity getID() {
+  public Identity getId() {
     return getIdentity();
   }
   

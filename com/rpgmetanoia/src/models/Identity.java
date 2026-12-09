@@ -5,22 +5,22 @@ import java.io.Serializable;
 public class Identity implements Serializable {
     private static final long serialVersionUID = 1L;
 
-    private int ID;
+    private int id;
     private String name;
-    private boolean lockID = false;
+    private boolean lockId = false;
 
-    public int getNumeralID() {
-        return ID;
+    public int getNumeralId() {
+        return id;
     }
 
-    public String getIDName() {
+    public String getIdName() {
         return name;
     }
 
-    public void setID(int id) {
-        if (lockID) return;
-        this.ID = id;
-        this.lockID = true;
+    public void setId(int id) {
+        if (lockId) return;
+        this.id = id;
+        this.lockId = true;
     }
 
     public void setName(String name) {

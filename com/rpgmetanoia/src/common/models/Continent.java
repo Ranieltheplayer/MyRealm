@@ -7,16 +7,16 @@ public class Continent {
     private int locationCounter;
     private final Location[] locations;
 
-    public Continent(int LocationCapacity) {
-        locations = new Location[Math.max(0, LocationCapacity)];
+    public Continent(int locationCapacity) {
+        locations = new Location[Math.max(0, locationCapacity)];
     }
 
     private void generateIdentity(int id, String name) {
-        identity.setID(id);
+        identity.setId(id);
         identity.setName(name);
     }
 
-    public void generateID(int id, String name) {
+    public void generateId(int id, String name) {
         generateIdentity(id, name);
     }
 
@@ -30,14 +30,14 @@ public class Continent {
       return getContinentLocationCount();
     }
 
-    private void pushContinentLocation(Location Location) {
-        if (Location != null && locationCounter < locations.length) {
-            locations[locationCounter++] = Location;
+    private void pushContinentLocation(Location location) {
+        if (location != null && locationCounter < locations.length) {
+            locations[locationCounter++] = location;
         }
     }
 
-    public void pushLocation(Location Location) {
-        pushContinentLocation(Location);
+    public void pushLocation(Location location) {
+        pushContinentLocation(location);
     }
 
     private Location returnContinentLocation(int slot) {

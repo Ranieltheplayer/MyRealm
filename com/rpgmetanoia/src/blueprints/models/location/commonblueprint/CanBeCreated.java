@@ -4,11 +4,11 @@ import com.rpgmetanoia.src.models.Identity;
 
 public interface CanBeCreated {
     boolean creatable();
-    boolean creatable(Identity anyID);
+    boolean creatable(Identity anyId);
     boolean creatable(Identity[] anyIDs);
     int createLimit();
     CanBeCreated create();
-    CanBeCreated createWith(Identity anyID);
-    CanBeCreated createBy(Identity createMethodID);
+    CanBeCreated createWith(Identity anyId);
+    CanBeCreated createBy(Identity createMethodId);
     CanBeCreated createThroughRequired();
 }

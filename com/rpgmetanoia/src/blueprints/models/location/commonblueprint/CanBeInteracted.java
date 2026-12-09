@@ -4,12 +4,12 @@ import com.rpgmetanoia.src.models.Identity;
 
 public interface CanBeInteracted {
     boolean interactable();
-    boolean interactable(Identity anyID);
+    boolean interactable(Identity anyId);
     boolean interactable(Identity[] anyIDs);
     int interactLimit();
     void interact();
-    void interactWith(Identity anyID);
+    void interactWith(Identity anyId);
     void interactWithGroup(Identity[] anyIDs);
-    void interactBy(Identity interactMethodID);
+    void interactBy(Identity interactMethodId);
     void interactThroughRequired();
 }
