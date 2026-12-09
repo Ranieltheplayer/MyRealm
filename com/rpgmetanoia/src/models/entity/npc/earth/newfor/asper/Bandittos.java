@@ -24,10 +24,6 @@ HasHealth
     public int attack() { return super.getAttack(); }
 
 
-
-
-
-
     @Override
     public void getDamaged(int atkAmount) {
         setHP(getHP() - Math.max(0, atkAmount));
