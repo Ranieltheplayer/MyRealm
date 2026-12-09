@@ -1,5 +1,9 @@
 package com.rpgmetanoia.src.blueprints.models.entity;
 
 public interface CanAttack {
-    int attack();
+    int getAttack();
+
+    default int attack() {
+        return getAttack();
+    }
 }

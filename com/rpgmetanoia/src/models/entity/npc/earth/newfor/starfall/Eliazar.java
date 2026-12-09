@@ -2,7 +2,6 @@ package com.rpgmetanoia.src.models.entity.npc.earth.newfor.starfall;
 
 import com.rpgmetanoia.src.common.models.*;
 import com.rpgmetanoia.src.blueprints.models.entity.*;
-import com.rpgmetanoia.src.behavior.types.EntityBehavior;
 
 public class Eliazar extends Entity 
 implements 
@@ -21,28 +20,15 @@ HasHealth
     }
 
     @Override
-    public int attack() { return super.getAttack(); }
-
-
-
-
-
-
-    @Override
     public void getDamaged(int atkAmount) {
-        setHp(getHp() - Math.max(0, atkAmount));
+        takeNonNegativeDamage(atkAmount);
     }
 
     public void pushSkill(Skill skill) { pushSkillSlot(skill); }
-    public void pushBehavior(EntityBehavior behavior) { super.pushBehavior(behavior); }
-    public void pushFamilialBehavior() { super.pushFamilialBehavior(); }
 
     public Skill returnSkill() { return returnSkillSlot(0); }
-    public EntityBehavior returnBehavior(int slot) { return super.returnBehavior(slot); }
 
     public Skill popAndReturnSkill() { return popAndReturnSkillSlot(); }
-    public EntityBehavior popAndReturnBehavior() { return super.popAndReturnBehavior(); }
 
     public void popSkill() { popSkillSlot(); }
-    public void popBehavior() { super.popBehavior(); }
 }

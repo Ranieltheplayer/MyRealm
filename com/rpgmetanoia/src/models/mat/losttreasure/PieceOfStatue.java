@@ -3,7 +3,6 @@ package com.rpgmetanoia.src.models.mat.losttreasure;
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.Throwable;
 import com.rpgmetanoia.src.models.Identity;
 import com.rpgmetanoia.src.common.models.Material;
-import com.rpgmetanoia.src.behavior.types.MaterialBehavior;
 import com.rpgmetanoia.src.blueprints.models.itemandmaterial.*;
 
 public class PieceOfStatue extends Material
@@ -29,16 +28,8 @@ Throwable
     return getBehaviorCount();
   }
   
-  public void pushBehavior(MaterialBehavior behavior) {
-    super.pushBehavior(behavior);
-  }
-  public MaterialBehavior returnBehavior(int slot) {
-    return super.returnBehavior(slot);
-  }
-  public MaterialBehavior popAndReturnBehavior() {
-    return super.popAndReturnBehavior();
-  }
-  public void popBehavior() {
-    super.popBehavior();
-  }
+
+
+
+
 }

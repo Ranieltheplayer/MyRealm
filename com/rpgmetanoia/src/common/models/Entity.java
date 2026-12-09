@@ -95,6 +95,10 @@ public class Entity {
     public Level getLevel() { return levels; }
     public int getHp() { return hp; }
     public void setHp(int hp) { this.hp = Math.max(0, hp); }
+    protected void takeDamage(int amount) { setHp(getHp() - amount); }
+    protected void takeNonNegativeDamage(int amount) {
+        setHp(getHp() - Math.max(0, amount));
+    }
     public int getDefense() { return def; }
     public void setDefense(int def) { this.def = def; }
     public int getAttack() { return atk; }
