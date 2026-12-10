@@ -1,12 +1,17 @@
 package cprototype.com.rpgmetanoia.src.common.model;
 
-public class Entity {
+import java.io.Serializable;
+import cprototype.com.rpgmetanoia.src.util.Gate;
+
+public class Entity implements Serializable 
+{
+    private static final long serialVersionUID = 1L;
+
     private Identity identity;
+
     private Component[] stats;
     private Item[] inventory;
     private Interaction[] actions;
-    
-    private boolean resizable;
     
     public Entity(
     Identity identity,
@@ -18,7 +23,6 @@ public class Entity {
         this.stats = stats;
         this.inventory = inventory;
         this.actions = actions;
-        this.resizable = false;
     }
     
     public Entity(
@@ -36,54 +40,56 @@ public class Entity {
         this.stats = new Component[componentSlots];
         this.inventory = new Item[inventorySlots];
         this.actions = new Interaction[actionSlots];
-        this.resizable = true;
     }
 
-    private static <T> boolean[] push(T[] slots, T value) 
+    public boolean[] addStat(Component stat)
     {
-        boolean[] result = {false, false};
-        if (value == null) return result;
-        
-        for (int i = 0; i < slots.length; i++) 
-        {
-            if (slots[i] == null) {
-                slots[i] = value;
-                return new boolean[] {true, true};
-            }
-        }
-        result[0] = true;
-        return result;
+        return Gate.push(stats, stat);
+    }
+    public Component removeAndGetStat() 
+    {
+        return Gate.popAndReturn(stats);
+    }
+    public Component getStat(int slot)
+    {
+        return Gate.get(stats, slot);
+    }
+    public void removeStat()
+    {
+        Gate.pop(stats);
     }
 
-    private static <T> T popAndReturn(T[] slots) 
+    public boolean[] addItem(Item item)
     {
-        for (int i = slots.length - 1; i >= 0; i--)
-        {
-            if (slots[i] != null)
-            {
-                T value = slots[i];
-                slots[i] = null;
-                return value;
-            }
-        }
-        return null;
+        return Gate.push(inventory, item);
     }
-    
-    private static <T> T get(T[] slots, int slot) 
+    public Item removeAndGetItem() 
     {
-        if (slot < 0 || slot >= slots.length) return null;
-        return slots[slot];
+        return Gate.popAndReturn(inventory);
     }
-    
-    private static <T> void pop(T[] slots) 
+    public Item getItem(int slot)
     {
-        for (int i = slots.length - 1; i >= 0; i--) 
-        {
-            if (slots[i] != null)
-            {
-                slots[i] = null;
-                return;
-            }
-        }
+        return Gate.get(inventory, slot);
+    }
+    public void removeItem()
+    {
+        Gate.pop(inventory);
+    }
+
+    public boolean[] addAction(Interaction action)
+    {
+        return Gate.push(actions, action);
+    }
+    public Interaction removeAndGetAction() 
+    {
+        return Gate.popAndReturn(actions);
+    }
+    public Interaction getAction(int slot)
+    {
+        return Gate.get(actions, slot);
+    }
+    public void removeAction()
+    {
+        Gate.pop(actions);
     }
 }

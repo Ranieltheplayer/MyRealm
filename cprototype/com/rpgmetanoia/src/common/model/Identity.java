@@ -4,7 +4,7 @@ import java.io.Serializable;
 
 public class Identity implements Serializable 
 {
-    public final int serialVersionUID = 1L;
+    private static final long serialVersionUID = 1L;
     
     private int sharedID;
     private int id;
@@ -22,7 +22,7 @@ public class Identity implements Serializable
     
     public int getSharedID() { return this.sharedID; }
     public int getID() { return this.id; }
-    public int getName() { return this.name; }
+    public String getName() { return this.name; }
     
     public void setName(String name) { this.name = name; }
 }
