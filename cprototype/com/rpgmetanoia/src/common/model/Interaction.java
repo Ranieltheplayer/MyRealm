@@ -32,9 +32,9 @@ public class Interaction implements Serializable
     public int getID() { return this.identity.getID(); }
     public String getName() { return this.identity.getName(); }
  
-    public void addBehavior(Component behavior)
+    public boolean[] addBehavior(Component behavior)
     {
-    Gate.push(behaviors, behavior);
+    return Gate.push(behaviors, behavior);
     }
     public Component getBehavior(int slot)
     {
