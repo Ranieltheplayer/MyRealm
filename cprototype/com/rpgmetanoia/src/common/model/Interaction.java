@@ -7,14 +7,14 @@ public class Interaction implements Serializable
 {
     private static final long serialVersionUID = 1L;
     Identity identity;
-    Component[] neededComponents;
+    Component[] behaviors;
 
     public Interaction(
     Identity identity,
-    Component[] neededComponents)
+    Component[] behaviors)
     {
     this.identity = identity;
-    this.neededComponents = neededComponents;
+    this.behaviors = behaviors;
     }
 .   
     public Interaction(
@@ -25,27 +25,27 @@ public class Interaction implements Serializable
     {
     this.identity = new Identity(
     sharedID, id, name);
-    this.neededComponents = new Components(slots);
+    this.behaviors = new Components(slots);
     }
 
     public int getSharedID() { return this.identity.getSharedID(); }
     public int getID() { return this.identity.getID(); }
     public String getName() { return this.identity.getName(); }
  
-    public void addNeededComponent(Component needed)
+    public void addBehavior(Component behavior)
     {
-    Gate.push(neededComponents, needed);
+    Gate.push(behaviors, behavior);
     }
-    public Component getNeededComponent(int slot)
+    public Component getBehavior(int slot)
     {
-    Gate.return(neededComponents, slot);
+    Gate.return(behaviors, slot);
     }
-    public Component removeAndGetNeededComponent()
+    public Component removeAndGetBehavior
     {
-    Gate.popAndReturn(neededComponents);
+    Gate.popAndReturn(behaviors);
     }
-    public void removeComponent()
+    public void removeBehavior()
     {
-    Gate.pop(neededComponents);
+    Gate.pop(behaviors);
     }
 }
