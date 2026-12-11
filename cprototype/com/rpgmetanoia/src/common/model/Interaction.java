@@ -25,7 +25,7 @@ public class Interaction implements Serializable
     {
     this.identity = new Identity(
     sharedID, id, name);
-    this.behaviors = new Components(slots);
+    this.behaviors = new Components[slots];
     }
 
     public int getSharedID() { return this.identity.getSharedID(); }
