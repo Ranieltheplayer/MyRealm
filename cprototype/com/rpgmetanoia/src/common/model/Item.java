@@ -32,9 +32,9 @@ public class Item implements Serializable
     public int getID() { return this.identity.getID(); }
     public String getName() { return this.identity.getName(); }
 
-    public void addValueComponent(Component value)
+    public boolean[] addValueComponent(Component value)
     {
-    Gate.push(values, value);
+    return Gate.push(values, value);
     }
     public Component getValueComponent(int slot)
     {
