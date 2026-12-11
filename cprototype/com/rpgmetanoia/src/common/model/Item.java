@@ -20,11 +20,12 @@ public class Item implements Serializable
     public Item(
     int sharedID,
     int id,
-    String name)
+    String name,
+    int slots)
     {
     this.identity = new Identity(
     sharedID, id, name);
-    this.values = new Component[];
+    this.values = new Component[slots];
     }
 
     public int getSharedID() { return this.identity.getSharedID(); }
