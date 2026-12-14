@@ -1,6 +1,8 @@
 package cprototype.com.rpgmetanoia.src.common.model;
 
+import java.util.UUID;
 import java.io.Serializable;
+import cprototype.com.rpgmetanoia.src.util.Gate;
 import cprototype.com.rpgmetanoia.src.common.model.Identity;
 
 public class Interaction implements Serializable 
@@ -16,20 +18,20 @@ public class Interaction implements Serializable
     this.identity = identity;
     this.behaviors = behaviors;
     }
-.   
+    
     public Interaction(
-    int sharedID,
-    int id,
+    UUID sharedID,
+    UUID id,
     String name,
     int slots)
     {
     this.identity = new Identity(
     sharedID, id, name);
-    this.behaviors = new Components[slots];
+    this.behaviors = new Component[slots];
     }
 
-    public int getSharedID() { return this.identity.getSharedID(); }
-    public int getID() { return this.identity.getID(); }
+    public UUID getSharedID() { return this.identity.getSharedID(); }
+    public UUID getID() { return this.identity.getID(); }
     public String getName() { return this.identity.getName(); }
  
     public boolean[] addBehavior(Component behavior)
@@ -38,11 +40,11 @@ public class Interaction implements Serializable
     }
     public Component getBehavior(int slot)
     {
-    Gate.return(behaviors, slot);
+    return Gate.get(behaviors, slot);
     }
-    public Component removeAndGetBehavior
+    public Component removeAndGetBehavior()
     {
-    Gate.popAndReturn(behaviors);
+    return Gate.popAndReturn(behaviors);
     }
     public void removeBehavior()
     {

@@ -1,6 +1,8 @@
 package cprototype.com.rpgmetanoia.src.common.model;
 
+import java.util.UUID;
 import java.io.Serializable;
+import cprototype.com.rpgmetanoia.src.util.Gate;
 import cprototype.com.rpgmetanoia.src.common.model.Identity;
 
 public class Item implements Serializable 
@@ -18,8 +20,8 @@ public class Item implements Serializable
     }
 
     public Item(
-    int sharedID,
-    int id,
+    UUID sharedID,
+    UUID id,
     String name,
     int slots)
     {
@@ -28,8 +30,8 @@ public class Item implements Serializable
     this.values = new Component[slots];
     }
 
-    public int getSharedID() { return this.identity.getSharedID(); }
-    public int getID() { return this.identity.getID(); }
+    public UUID getSharedID() { return this.identity.getSharedID(); }
+    public UUID getID() { return this.identity.getID(); }
     public String getName() { return this.identity.getName(); }
 
     public boolean[] addValueComponent(Component value)
@@ -38,11 +40,11 @@ public class Item implements Serializable
     }
     public Component getValueComponent(int slot)
     {
-    Gate.return(values, slot);
+    return Gate.get(values, slot);
     }
     public Component removeAndGetValueComponent()
     {
-    Gate.popAndReturn(values);
+    return Gate.popAndReturn(values);
     }
     public void removeComponent()
     {

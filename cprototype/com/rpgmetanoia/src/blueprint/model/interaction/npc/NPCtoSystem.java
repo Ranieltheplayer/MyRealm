@@ -1,0 +1,3 @@
+package cprototype.com.rpgmetanoia.src.blueprint.model.interaction.npc;
+
+public interface NPCtoSystem {}

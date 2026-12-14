@@ -1,18 +1,19 @@
 package cprototype.com.rpgmetanoia.src.common.model;
 
+import java.util.UUID;
 import java.io.Serializable;
 
 public class Identity implements Serializable 
 {
     private static final long serialVersionUID = 1L;
     
-    private int sharedID;
-    private int id;
+    private UUID sharedID;
+    private UUID id;
     private String name;
     
     public Identity(
-    int sharedID,
-    int id,
+    UUID sharedID,
+    UUID id,
     String name) 
     {
         this.sharedID = sharedID;
@@ -20,8 +21,8 @@ public class Identity implements Serializable
         this.name = name;
     }
     
-    public int getSharedID() { return this.sharedID; }
-    public int getID() { return this.id; }
+    public UUID getSharedID() { return this.sharedID; }
+    public UUID getID() { return this.id; }
     public String getName() { return this.name; }
     
     public void setName(String name) { this.name = name; }

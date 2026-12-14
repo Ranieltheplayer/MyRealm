@@ -1,5 +1,6 @@
 package cprototype.com.rpgmetanoia.src.common.model;
 
+import java.util.UUID;
 import java.io.Serializable;
 import cprototype.com.rpgmetanoia.src.util.Gate;
 
@@ -26,8 +27,8 @@ public class Entity implements Serializable
     }
     
     public Entity(
-    int sharedID,
-    int id,
+    UUID sharedID,
+    UUID id,
     String name,
     int componentSlots,
     int inventorySlots,
