@@ -4,19 +4,22 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
-public class FileStream {
+public final class FileStream {
 
     private FileStream() {}
 
-    public static String read(Path path)
-            throws IOException {
+    public static void write(
+        Path path,
+        byte[] data
+    ) throws IOException {
 
-        return Files.readString(path);
+        Files.write(path, data);
     }
 
-    public static void write(Path path, String content)
-            throws IOException {
+    public static byte[] read(
+        Path path
+    ) throws IOException {
 
-        Files.writeString(path, content);
+        return Files.readAllBytes(path);
     }
 }
