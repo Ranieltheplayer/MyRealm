@@ -1,2 +1,4 @@
+# Maven puts built game files and test reports in this folder.
 target/
+# The running game writes its saved game here by default.
 myrealm-example-save.properties

@@ -15,15 +15,19 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+/** Checks that saved games can be brought back safely. */
 class SaveRepositoryTest {
+    // JUnit gives each test a clean little folder for its save files.
     @TempDir
     Path temporaryDirectory;
 
     @Test
+    /** Saving and loading should bring back the same important game pieces. */
     void saveAndLoadRoundTripModelState() throws IOException {
         Path savePath = temporaryDirectory.resolve("game.properties");
         SaveRepository repository = new SaveRepository(savePath);
         GameWorld original = new GameWorld();
+        // Make a few changes so the test can check more than a brand-new game.
         original.perform(Action.MOVE_RIGHT);
         original.perform(Action.MOVE_RIGHT);
         original.perform(Action.INTERACT);
@@ -31,6 +35,7 @@ class SaveRepositoryTest {
         repository.save(original);
         GameWorld loaded = repository.load();
 
+        // The loaded hero and potion should match the game we saved.
         assertEquals(original.player().position(), loaded.player().position());
         assertEquals(original.player().health(), loaded.player().health());
         assertEquals(original.player().potions(), loaded.player().potions());
@@ -39,6 +44,7 @@ class SaveRepositoryTest {
     }
 
     @Test
+    /** Broken save words should cause a clear error, not a pretend good game. */
     void invalidSaveDataProducesAnExplicitError() throws IOException {
         Path savePath = temporaryDirectory.resolve("invalid.properties");
         Files.writeString(savePath, """
@@ -54,11 +60,13 @@ class SaveRepositoryTest {
                 """);
 
         SaveRepository repository = new SaveRepository(savePath);
+        // The hero is inside a wall, so the saved board pieces are not allowed.
         IOException exception = assertThrows(IOException.class, repository::load);
         assertTrue(exception.getMessage().contains("invalid"));
     }
 
     @Test
+    /** Loading should remember where both characters were and how much health they had. */
     void saveRestoresEntitiesAtTheirPersistedPositions() throws IOException {
         Path savePath = temporaryDirectory.resolve("position.properties");
         GameWorld original = GameWorld.restore(new com.rpgmetanoia.example.game.WorldSnapshot(

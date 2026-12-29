@@ -2,19 +2,24 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <!-- This tells Maven which recipe and project details to use. -->
     <modelVersion>4.0.0</modelVersion>
 
+    <!-- These names help Maven tell this little game apart from other projects. -->
     <groupId>com.rpgmetanoia.example</groupId>
     <artifactId>java-rpg-slice</artifactId>
     <version>1.0-SNAPSHOT</version>
 
+    <!-- Shared settings, like the Java version and the test-library version. -->
     <properties>
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.version>5.11.4</junit.version>
     </properties>
 
+    <!-- Extra tools the game needs while it is being checked. -->
     <dependencies>
+        <!-- JUnit helps the tests ask questions and check the answers. -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
@@ -23,18 +28,22 @@
         </dependency>
     </dependencies>
 
+    <!-- These helpers build the game, run its tests, and make a runnable jar. -->
     <build>
         <plugins>
+            <!-- Compiles the game using the Java version named above. -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
             </plugin>
+            <!-- Finds and runs the tests. -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.5.2</version>
             </plugin>
+            <!-- Packs the game into one jar file and writes down where it starts. -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-jar-plugin</artifactId>
@@ -42,6 +51,7 @@
                 <configuration>
                     <archive>
                         <manifest>
+                            <!-- This is the first class to run when opening the jar. -->
                             <mainClass>com.rpgmetanoia.example.Main</mainClass>
                         </manifest>
                     </archive>

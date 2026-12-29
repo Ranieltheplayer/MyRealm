@@ -1,14 +1,15 @@
-# Java RPG vertical slice
+# Little Java RPG
 
-A small, runnable 2D RPG example built with Java 17+, Swing, and Maven. It is
-deliberately separate from the experimental `proto` and `cprototype` trees.
-The example demonstrates a complete path through game rules, a fixed-step
-update loop, rendering, input, persistence, and tests without requiring a game
-engine or third-party runtime libraries.
+A small game with a hero, a slime, and a potion. You can play in a window or
+type commands in a terminal. The Java files show how the game works, from
+moving the hero to saving and loading a game.
+
+You need Java 17 or newer and Maven to build and run it. This example is kept
+separate from the other experimental game folders.
 
 ## Run
 
-From this directory:
+Open a terminal in this folder. Then ask Maven to check the game and make it:
 
 ```sh
 mvn test
@@ -16,55 +17,51 @@ mvn package
 java -jar target/java-rpg-slice-1.0-SNAPSHOT.jar
 ```
 
-The last command can also be run after compilation with:
+The last line opens the picture-window game. You can also start it this way:
 
 ```sh
 mvn exec:java -Dexec.mainClass=com.rpgmetanoia.example.Main
 ```
 
-To play the same game in a terminal instead of opening the Swing window:
+To play by typing words instead of using the picture window:
 
 ```sh
 java -cp target/java-rpg-slice-1.0-SNAPSHOT.jar com.rpgmetanoia.example.TextMain
 ```
 
-Pass a save-file path as the first argument to either entry point.
+You can give either game a different save-file name as its first extra word.
 
-The game creates `myrealm-example-save.properties` in the current directory
-when saved. Set a different save path as the first argument to the application.
+When you save, the game makes `myrealm-example-save.properties` in this folder.
+Give the game a different first extra word if you want the save in another file.
 
-## Controls and rules
+## Buttons and game rules
 
-- **WASD / arrow keys**: move one tile; room boundaries, stone, and the slime block movement.
-- **Space**: collect the potion while standing on it.
-- **E**: drink one potion to restore up to five health.
-- **F**: attack an adjacent slime for three damage. A surviving slime retaliates for one damage.
-- **F5 / F9**: save / load.
+- **WASD / arrow keys**: walk one spot. The edge, stones, and slime stop you.
+- **Space**: pick up the potion when you stand on it.
+- **E**: drink a potion to get back up to five health.
+- **F**: hit a slime next to you. It loses three health and, if it is still up, hits back for one.
+- **F5 / F9**: put the game in the save box / bring it back.
 
-Health is bounded by its maximum, inventory cannot go negative, dead enemies
-cannot be attacked, and movement is resolved against the room before changing
-the player position. These rules live in the model rather than the Swing view.
+Health cannot go below zero or above its biggest number. You cannot carry fewer
+than zero potions, hit a slime that is already down, or walk through a wall.
+These rules live with the game pieces, not in the window pictures.
 
 ## Design notes
 
-- `GameWorld` owns the rules and model entities; `GamePanel` translates input,
-  runs updates, and paints a read-only view.
-- The Swing timer feeds a fixed-step accumulator. Elapsed time is capped to
-  avoid a catch-up spiral after a pause.
-- The room uses simple procedural shapes instead of external art assets. The
-  player has a small time-based idle animation; replacing the drawing with a
-  sprite sheet is a renderer/resource-loading exercise, not a gameplay rule.
-- Saves use Java `Properties` with an explicit schema version, strict value
-  validation, and an atomic replace where the filesystem supports it. The
-  format is intentionally simple so migration behavior is visible.
-- JUnit tests cover movement, combat, consumable rules, save/load, and invalid
-  save data, plus terminal command handling. Neither interface is needed to
-  run tests.
+- `GameWorld` is the referee: it checks the rules. `GamePanel` listens for
+  buttons and draws what the referee says is happening.
+- A small clock makes the game take evenly spaced steps. If the computer pauses,
+  the clock does not try to do too many steps at once.
+- The room and characters are drawn from simple shapes, so no picture files are
+  needed. The hero and slime wiggle a little while they wait.
+- A save is a little text note with a version number. The game checks the note
+  before using it, and tries to replace old saves safely.
+- The tests pretend to play and check walking, fighting, potions, saving, and
+  typing commands. You do not need to open either game to run the tests.
 
 ## Suggested next steps
 
-Add a structured asset manager and sprite-sheet animation, then expand rules
-only after writing down their invariants and tests. For a larger game, choose
-one of `proto` or `cprototype` as the authoritative implementation and migrate
-features into a conventional build rather than combining duplicate models
-implicitly.
+Try adding picture files for the characters, or give the hero another thing to
+do. Before adding a new rule, write down what should happen and add a test that
+checks it. For a bigger game, choose one of `proto` or `cprototype` to grow;
+do not quietly mix two copies of the same game pieces.
