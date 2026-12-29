@@ -1,5 +1,7 @@
 package cprototype.com.rpgmetanoia.src.util;
 
+import java.io.*;
+
 public final class Serializer {
 
     private Serializer() {}

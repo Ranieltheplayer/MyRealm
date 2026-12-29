@@ -10,20 +10,26 @@ public class Entity implements Serializable
 
     private Identity identity;
 
-    private Component[] stats;
+    private Component<?>[] stats;
     private Item[] inventory;
     private Interaction[] actions;
+    private Skill[] skills;
+    private Ability[] abilities;
     
     public Entity(
     Identity identity,
-    Component[] stats,
+    Component<?>[] stats,
     Item[] inventory,
-    Interaction[] actions)
+    Interaction[] actions,
+    Skill[] skills,
+    Ability[] abilities)
     {
         this.identity = identity;
         this.stats = stats;
         this.inventory = inventory;
         this.actions = actions;
+        this.skills = skills;
+        this.abilities = abilities;
     }
     
     public Entity(
@@ -32,26 +38,30 @@ public class Entity implements Serializable
     String name,
     int componentSlots,
     int inventorySlots,
-    int actionSlots) 
+    int actionSlots,
+    int skillSlots,
+    int abilitySlots) 
     {
         this.identity = new Identity(
         sharedID, 
         id, 
         name);
-        this.stats = new Component[componentSlots];
+        this.stats = new Component<?>[componentSlots];
         this.inventory = new Item[inventorySlots];
         this.actions = new Interaction[actionSlots];
+        this.skills = new Skill[skillSlots];
+        this.abilities = new Ability[abilitySlots];
     }
 
-    public boolean[] addStat(Component stat)
+    public boolean[] addStat(Component<?> stat)
     {
         return Gate.push(stats, stat);
     }
-    public Component removeAndGetStat() 
+    public Component<?> removeAndGetStat() 
     {
         return Gate.popAndReturn(stats);
     }
-    public Component getStat(int slot)
+    public Component<?> getStat(int slot)
     {
         return Gate.get(stats, slot);
     }
@@ -92,5 +102,43 @@ public class Entity implements Serializable
     public void removeAction()
     {
         Gate.pop(actions);
+    }
+    
+    public boolean[] addSkill(Skill skill)
+    {
+        return Gate.push(skills, skill);
+    }
+    public Skill removeAndGetSkill() 
+    {
+        return Gate.popAndReturn(skills);
+    }
+    public Skill getSkill(int slot)
+    {
+        return Gate.get(skills, slot);
+    }
+    public void removeSkill()
+    {
+        Gate.pop(skills);
+    }
+    
+    public boolean[] addAbility(Ability ability)
+    {
+        return Gate.push(abilities, ability);
+    }
+    public Ability removeAndGetAbility() 
+    {
+        return Gate.popAndReturn(abilities);
+    }
+    public Ability getAbility(int slot)
+    {
+        return Gate.get(abilities, slot);
+    }
+    public Ability getAbilirt(int slot)
+    {
+        return getAbility(slot);
+    }
+    public void removeAbility()
+    {
+        Gate.pop(abilities);
     }
 }

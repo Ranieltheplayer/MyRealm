@@ -9,11 +9,11 @@ public class Location implements Serializable
     private static final long serialVersionUID = 1L;
     Identity identity;
 
-    Component[] locationComponents;
+    Component<?>[] locationComponents;
 
     public Location(
     Identity identity,
-    Component[] locationComponents)
+    Component<?>[] locationComponents)
     {
     this.identity = identity;
     this.locationComponents = locationComponents;
@@ -27,22 +27,22 @@ public class Location implements Serializable
     {
     this.identity = new Identity(
     sharedID, id, name);
-    this.locationComponents = new Component[slots];
+    this.locationComponents = new Component<?>[slots];
     }
 
     public UUID getSharedID() { return this.identity.getSharedID(); }
     public UUID getID() { return this.identity.getID(); }
     public String getName() { return this.identity.getName(); }
 
-    public boolean[] addValueComponent(Component value)
+    public boolean[] addValueComponent(Component<?> value)
     {
     return Gate.push(locationComponents, value);
     }
-    public Component getValueComponent(int slot)
+    public Component<?> getValueComponent(int slot)
     {
     return Gate.get(locationComponents, slot);
     }
-    public Component removeAndGetValueComponent()
+    public Component<?> removeAndGetValueComponent()
     {
     return Gate.popAndReturn(locationComponents);
     }

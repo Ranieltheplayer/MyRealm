@@ -2,29 +2,32 @@ package cprototype.com.rpgmetanoia.src.common.util;
 
 import java.io.Serializable;
 
-public class Context implements Serializable
-{
-    private static final long serialVersionUID = 1L;
-    private String[] lines;
+import cprototype.com.rpgmetanoia.src.util.Gate;
 
+public class Context<T> implements Serializable
+{
+    public static final long serialVersionUID = 1L;
+    private T[] lines;
+
+    @SuppressWarnings("unchecked")
     public Context(
         int numberOfSlots
     )
     {
-        this.lines = new String[numberOfSlots];
+        this.lines = (T[]) new Object[numberOfSlots];
     }
 
-    public String[] getLines() { return this.lines; }
+    public T[] getLines() { return this.lines; }
 
-    public boolean[] addNewLine(String path)
+    public boolean[] addNewLine(T path)
     {
     return Gate.push(lines, path);
     }
-    public String getLine(int slot)
+    public T getLine(int slot)
     {
     return Gate.get(lines, slot);
     }
-    public String removeAndGetLine()
+    public T removeAndGetLine()
     {
     return Gate.popAndReturn(lines);
     }
