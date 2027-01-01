@@ -4,7 +4,7 @@ public enum EquipmentUseState {
     IDLE(1),
     PREPARED(2),
     READY(3),
-    BEINGUSED(4),
+    ONUSE(4),
     COOLDOWN(5);
 
 
