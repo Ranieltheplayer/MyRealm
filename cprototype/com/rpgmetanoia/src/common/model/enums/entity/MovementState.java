@@ -4,11 +4,14 @@ import cprotootype.com.rpgmetanoia.src.common.model.enums.StateEnum;
 
 public enum MovementState {
     STATIONARY(1),
+    
     CRAWLING(2),
     WALKING(3),
     RUNNING(4),
     SPRINTING(5),
+
     ONTRANSPORTATION(6),
+
     FLYING(7),
     SWIMMING(8),
     SLIDING(9),
